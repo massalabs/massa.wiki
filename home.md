@@ -1,0 +1,4 @@
+- [How to close a function spawn in another task cleanly](https://gitlab.com/massalabs/massa-network/-/wikis/Close-xxxxxx_fn-cleanly)
+- [How we are going to test a node individually](https://gitlab.com/massalabs/massa-network/-/wikis/Functional-testing-of-one-node)
+- [Network controller planned updates](https://gitlab.com/massalabs/massa-network/-/wikis/Network-Controller-Update)
+- [Diagram of communication between functions in separated tasks](https://gitlab.com/massalabs/massa-network/-/wikis/Who-is-talking-to-me-%3F) 
