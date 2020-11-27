@@ -3,3 +3,4 @@
 - [Network controller planned updates](https://gitlab.com/massalabs/massa-network/-/wikis/Network-Controller-Update)
 - [Diagram of communication between functions in separated tasks](https://gitlab.com/massalabs/massa-network/-/wikis/Who-is-talking-to-me-%3F) 
 - [Peer banning management](https://gitlab.com/massalabs/massa-network/-/wikis/Peer-banning-management)
+- [Trace format](https://gitlab.com/massalabs/massa-network/-/wikis/Trace-format)
