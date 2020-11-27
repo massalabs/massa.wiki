@@ -24,4 +24,4 @@ The receiver of the event must close the stream and call:
 
 ### Remove banned
 Banned peers stay banned until their number exceed the configuration property:max_banned_peers.
-In this case older banned are removed to keep all banned peer under this number.
+In this case banned peers with older activity are removed to keep all banned peers under this number.
