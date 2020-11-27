@@ -6,3 +6,4 @@ Trace messages will be written using the following format:
 
 If the function is implemented for a struct functio_name is StructName::function_name
  
+In message relevant elements will be separated by ::
