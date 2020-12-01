@@ -14,6 +14,6 @@ B -->|node_command_xx<NodeCommand>| C(node_controller_fn);
 C -->|node_event_xx<NodeEvent>| B;
 C -->|writer_xx<Message>| D(node_writer_fn);
 D -->|writer_evt_xx<bool>| C;
-B -->|consensus_command_xx<ConsensusCommand>| E(consensus_controller_fn);
-E -->|consensus_event_xx<ConsensusEvent>| B;
+B -->|protocol_command_xx<ProtocolCommand>| E(consensus_controller_fn);
+E -->|protocol_event_xx<ProtocolEvent>| B;
 ```
