@@ -14,7 +14,6 @@ B -->|node_command_xx<NodeCommand>| C(node_controller_fn);
 C -->|node_event_xx<NodeEvent>| B;
 C -->|writer_xx<Message>| D(node_writer_fn);
 D -->|writer_evt_xx<bool>| C;
-B -->|consensus_query_xx<Hash>| E(consensus_controller_fn);
-B -->|consensus_info_xx<Block>| E;
+B -->|consensus_command_xx<Hash>| E(consensus_controller_fn);
 E -->|consensus_event_xx<Block>| B;
 ```
