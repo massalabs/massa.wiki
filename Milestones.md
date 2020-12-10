@@ -24,8 +24,11 @@ Config:
 - RND seed
 
 Selection:
-- create rng.rs
+- create crypto/rng.rs
   - implement Prng trait that implements SeedableRng and RngCore using https://rust-random.github.io/rand/rand_xoshiro/struct.Xoshiro256PlusPlus.html
+  - seed with seed from config
+  - use for selection
+  - create an extra function to compute the selected node ID  at any thread and slot number
 
 Block creation:
 
