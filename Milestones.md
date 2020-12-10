@@ -21,8 +21,11 @@ Config:
 - the index of the current node in the list above
 - t_0
 - T
+- RND seed
 
 Selection:
+- create rng.rs
+  - implement Prng trait that implements SeedableRng and RngCore using https://rust-random.github.io/rand/rand_xoshiro/struct.Xoshiro256PlusPlus.html
 
 Block creation:
 
