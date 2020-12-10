@@ -31,10 +31,13 @@ When a node creates a block, it shares it with all peers, who verify the block p
 **v1.1: Bootstrap join, realistic network layout, discovery, relay**
 
 
-**v1.2: Endorsements**
+**v1.2: Transactions can have multiple output addresses, transaction timeout**
 
 
-**v1.3: smart contracts**
+**v1.3: Endorsements**
+
+
+**v1.4: smart contracts**
 
 
 **v2.0: mainnet**
