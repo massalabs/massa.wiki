@@ -6,7 +6,7 @@ The blockclique parameters can be e.g. T=2 threads, t0=32s, F=32 blocks, no endo
 When a node creates a block, it shares it with all peers, who verify the block producer and update the blockclique with the consensus rule.
 
 - Data: blocks
-- Synchro: known fully connected p2p layout, broadcast blocks to all peers
+- Network: known fully connected p2p layout, broadcast blocks to all peers
 - Consensus: Full consensus without endorsements
 - Selection: Pseudo-random
 - CLI API: query blocks, blockclique, current refs, anything useful for debug
