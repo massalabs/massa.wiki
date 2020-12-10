@@ -12,7 +12,7 @@ When a node creates a block, it shares it with all peers, who verify the block p
 - CLI API: query blocks, blockclique, current refs, anything useful for debug
 
 
-1ère étape: selection
+**1ère étape: selection**
 
 Config:
 - Genesis blocks
@@ -48,10 +48,11 @@ Data structures:
   - Vec<Hashmap<Hash, Block>> where each of the  T elements of the vec represents a thread
 
 
-2ème étape: consensus 
+**2ème étape: consensus **
   - graph library (find one, add anything missing to its upstream)
+  - implémenter l'algo de consensus de Blockclique (voir https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py)
 
-3ème étape: CLI API système de query en direct du node
+**3ème étape: CLI API système de query en direct du node**
 
 
 
