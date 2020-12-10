@@ -2,14 +2,14 @@
 
 A few nodes are present in the network from scratch, they know their IPs, they each own a roll.
 They are pseudo-randomly selected to produce blocks (with no operations).
-The blockclique parameters can be e.g. T=2 threads, t0=32s, F=32 blocks, E=0 endorsements.
+The blockclique parameters can be e.g. T=2 threads, t0=32s, F=32 blocks, no endorsements.
 When a node creates a block, it shares it with all peers, who verify the block producer and update the blockclique with the consensus rule.
 
 - Data: blocks
 - Synchro: known fully connected p2p layout, broadcast blocks to all peers
 - Consensus: Full consensus without endorsements
 - Selection: Pseudo-random
-- API: query blockclique, current refs, anything useful for debug
+- CLI API: query blocks, blockclique, current refs, anything useful for debug
 
 
 **v0.2: Nodes join through full download and verify**
@@ -20,7 +20,9 @@ When a node creates a block, it shares it with all peers, who verify the block p
 
 **v0.4: PoS Selection**
 
+**v0.5: Remote API **
 
+**v0.6: Web explorer **
 
 
 **v1.0: Testnet**
