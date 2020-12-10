@@ -35,9 +35,14 @@ Block creation:
   - as soon as one of those arrives at the current time, emit a block whose parents are the latest blocks of each thread. Get them through a function get_best_parents().
 
 Block reception:
+  - check if we already saw it (if so, ignore it)
   - verify structure
   - verify signature
   - verify that it was the creator's turn to create a block in that slot
+  - if OK:
+    - process the block in consensus (+ store it)
+    - propagate it
+  - if not, just store the hash in a limited size blacklist
 
 Data structures:
 
