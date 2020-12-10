@@ -32,7 +32,8 @@ Selection:
 
 Block creation:
   - monitor which slots are drawn for our node index
-  - as soon as one of those arrives at the current time, emit a block whose parents are the latest blocks of each thread. Get them through a function get_best_parents().
+  - as soon as one of those arrives at the current time, emit a block whose parents are the latest blocks of each thread. Get them through a function get_best_parents()
+  - apply "block reception" while skipping the pure structure/signature verification
 
 Block reception:
   - check if we already saw it (if so, ignore it)
