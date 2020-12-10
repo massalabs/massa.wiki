@@ -22,7 +22,7 @@ When a node creates a block, it shares it with all peers, who verify the block p
 
 **v0.5: Remote API**
 
-**v0.6: Web explorer**
+**v0.6: Basic Web explorer like pos.blockclique.io**
 
 
 **v1.0: Testnet**
