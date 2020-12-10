@@ -16,11 +16,13 @@ When a node creates a block, it shares it with all peers, who verify the block p
 
 Config:
 - Genesis blocks
-- Start time
-- Nodes (addresses)
+- Start time (timestamp of the s_0^0 slot)
+- list of Nodes (pubkey, privkey)
+- the index of the current node in the list above
+- t_0
+- T
 
 Selection:
-
 
 Block creation:
 
