@@ -51,7 +51,7 @@ Data structures:
 
 **2ème étape: consensus**
   - graph library (find one, add anything missing to its upstream)
-  - implémenter l'algo de consensus de Blockclique (voir https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py)
+  - implement the consensus rule of Blockclique (voir https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py)
 
 
 **3ème étape: CLI API système de query en direct du node**
