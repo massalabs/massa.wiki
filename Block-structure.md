@@ -1,17 +1,17 @@
 Endorsement:
-    - numero de slot du bloc endorsé dans son thread
-    - hash du bloc endorsé
-    - clé publique de l'endorser
-    - signature de l'endorser
+- numero de slot du bloc endorsé dans son thread
+- hash du bloc endorsé
+- clé publique de l'endorser
+- signature de l'endorser
 
 Operation::Transaction:
-    - numéro de slot de début de validité
-    - numéro de slot de fin de validité
-    - clé publique de l'émetteur
-    - adresse du destinataire
-    - montant
-    - montant des frais de transaction
-    - signature de l'émetteur
+- numéro de slot de début de validité    
+- numéro de slot de fin de validité
+- clé publique de l'émetteur
+- adresse du destinataire
+- montant
+- montant des frais de transaction
+- signature de l'émetteur
 
 Q:
 Tous les trucs qui composent une transaction ont une taille fixe ?
