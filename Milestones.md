@@ -11,9 +11,12 @@ When a node creates a block, it shares it with all peers, who verify the block p
 - Selection: Pseudo-random
 - API: query blockclique, current refs, anything useful for debug
 
+
 **v0.2: Nodes join through full download and verify**
 
+
 **v0.3: Ledger, transaction emission, pool and verification**
+
 
 **v0.4: PoS Selection**
 
@@ -30,3 +33,7 @@ When a node creates a block, it shares it with all peers, who verify the block p
 
 
 **v1.3: smart contracts**
+
+
+**v2.0: mainnet**
+
