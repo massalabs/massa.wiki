@@ -1,27 +1,40 @@
-Endorsement:
-- numero de slot du bloc endorsé dans son thread
-- hash du bloc endorsé
-- clé publique de l'endorser
-- signature de l'endorser
+Block:
+- Hash of parents
+- Hash of the ledger
+- Endorsements
+- Transactions
+- Signature
+
+Endorsement (inside block):
+- signature
+
+Endorsement (emitted):
+- thread id
+- slot id
+- roll id
+- signature
 
 Operation::Transaction:
-- numéro de slot de début de validité    
-- numéro de slot de fin de validité
-- clé publique de l'émetteur
-- adresse du destinataire
-- montant
-- montant des frais de transaction
-- signature de l'émetteur
+- slot
+- public key of emitter
+- public key of receiver
+- slot id of end of validity
+- amount
+- transaction fees
+- signature
 
-Q:
-Tous les trucs qui composent une transaction ont une taille fixe ?
+## TODOs
+- How to handle transactions that have a end of validity date that is extremely far ?
 
-Si le temps de validité est écoulé sans que la transaction passe il se passe quoi ?
+## FAQ:
+**Transactions have a fixed size ?**
 
-Du coup ça permet d'avoir une borne supérieure sur le temps que met une transaction à etre acceptée
+For now yes, but it will change if we include transactions from multiple addresses to multiple addresses.
 
-Est-ce que plus la fin de la validité approche plus y a d'intérêt à inclure cette transaction ?
+**Why include a validity period for transactions ? What happens if the transaction is not included in a block before the blockchain reaches the end of validity slot ?**
 
-Elle risque pas de toujours passer derrière si y a toujours plus de transactions avec des frais de transactions plus élevés ?
+Transactions have a validity period so that they cannot be used later by some malicious user. In a high throughput architecture, we cannot check if a transaction has been already included in the blockchain in the far past. This validity period allow us to keep only recent transactions. This also put an upper bounds on the time that a transaction takes to be included in the blockchain. It might be useful for some applications where you want to know with certainty if the transactions is included or not (e.g. paiements).
 
-Les frais de transaction non nuls c'est meme quand on créé des blocks avec ses propres transactions ?
+**Is a transaction at risk of being not included if the transactions fees are lower than other transactions ?**
+
+If the network is not saturated then a transaction should always end up included has it is always profitable to include the transaction from a block creator perspective. If the network is saturated then most likely, only transactions with highest fees will be included. But this should not happen in our high throughput architecture.
