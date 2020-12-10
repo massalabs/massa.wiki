@@ -8,3 +8,6 @@
 
 ## Data structure
 - [Block](https://gitlab.com/massalabs/massa-network/-/wikis/Block-structure)
+
+## Milestones
+- [Milestones](https://gitlab.com/massalabs/massa-network/-/wikis/Milestones)
