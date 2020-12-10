@@ -11,3 +11,7 @@
 
 ## Milestones
 - [Milestones](https://gitlab.com/massalabs/massa-network/-/wikis/Milestones)
+
+## Algorithms
+
+- [IK_GPX efficient maxclique search](https://gitlab.com/massalabs/massa-network/-/wikis/IK_GPX-algorithm-for-finding-maximal-cliques)
