@@ -1,9 +1,9 @@
 **v0.1: Minimal blockclique consensus and communication**
 
-- A few nodes are present in the network from scratch, they know their IPs, they each own a roll.
-- They are pseudo-randomly selected to produce blocks (with no operations).
-- The blockclique parameters are e.g. T=2 threads, t0=32s, F=32 blocks, E=0 endorsements.
-- When a node creates a block, it shares it with all peers, who verify the block producer and update the blockclique with the consensus rule.
+A few nodes are present in the network from scratch, they know their IPs, they each own a roll.
+They are pseudo-randomly selected to produce blocks (with no operations).
+The blockclique parameters are e.g. T=2 threads, t0=32s, F=32 blocks, E=0 endorsements.
+When a node creates a block, it shares it with all peers, who verify the block producer and update the blockclique with the consensus rule.
 
 - Data: blocks
 - Synchro: known fully connected p2p layout, broadcast blocks to all peers
