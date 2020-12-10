@@ -46,10 +46,10 @@ Block reception:
 
 Data structures:
   - Vec<Hashmap<Hash, Block>> where each of the  T elements of the vec represents a thread
-  - graph library (find one, add anything missing to its upstream)
+
 
 2ème étape: consensus 
-
+  - graph library (find one, add anything missing to its upstream)
 
 3ème étape: CLI API système de query en direct du node
 
