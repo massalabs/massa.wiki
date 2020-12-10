@@ -1,5 +1,3 @@
-# Milestones
-
 **v0.1: Minimal blockclique consensus and communication**
 
 A few nodes are present in the network from scratch, they know their IPs, they each own a roll.
@@ -13,21 +11,18 @@ Consensus: Full consensus without endorsements
 Selection: Pseudo-random
 API: query blockclique, current refs, anything useful for debug
 
+**v0.2: Nodes join through full download and verify**
 
+**v0.3: Ledger, transaction emission, pool and verification**
 
-v0.2: Nodes join through full download and verify
+**v0.4: PoS Selection**
 
-v0.3: Ledger, transaction emission, pool and verification
+**v0.5: Endorsements**
 
-v0.4: PoS Selection
+**v0.6: Bootstrap join, realistic network layout, discovery, relay**
 
-v0.5: Endorsements
+**v0.7: Cryptography**
 
-v0.6: Bootstrap join, realistic network layout, discovery, relay
+**v0.8: Basic Security**
 
-v0.7: Cryptography
-
-
-v0.8: Basic Security
-
-v1.0: Testnet
+**v1.0: Testnet**
