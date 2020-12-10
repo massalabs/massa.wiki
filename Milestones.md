@@ -25,7 +25,7 @@ When a node creates a block, it shares it with all peers, who verify the block p
 **v0.6: Basic Web explorer like pos.blockclique.io**
 
 
-**v1.0: Testnet**
+**v1.0: Testnet: Q1 2021**
 
 
 **v1.1: Bootstrap join, realistic network layout, discovery, relay**
@@ -40,5 +40,5 @@ When a node creates a block, it shares it with all peers, who verify the block p
 **v1.4: smart contracts**
 
 
-**v2.0: mainnet**
+**v2.0: Mainnet: Q1 2021**
 
