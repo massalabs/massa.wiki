@@ -18,7 +18,7 @@ When a node creates a block, it shares it with all peers, who verify the block p
 **v0.3: Ledger, transaction emission, pool and verification**
 
 
-**v0.4: PoS Selection**
+**v0.4: PoS Selection: rolls, snapshots, random seeding**
 
 **v0.5: Remote API**
 
