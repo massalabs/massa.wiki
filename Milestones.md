@@ -35,6 +35,9 @@ Block creation:
   - as soon as one of those arrives at the current time, emit a block whose parents are the latest blocks of each thread. Get them through a function get_best_parents().
 
 Block reception:
+  - verify structure
+  - verify signature
+  - verify that it was the creator's turn to create a block in that slot
 
 Data structures:
 
