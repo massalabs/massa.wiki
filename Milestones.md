@@ -31,6 +31,8 @@ Selection:
   - create an extra function to compute the selected node ID  at any thread and slot number
 
 Block creation:
+  - monitor which slots are drawn for our node index
+  - as soon as one of those arrives at the current time, emit a block whose parents are the latest blocks of each thread. Get them through a function get_best_parents().
 
 Block reception:
 
