@@ -21,15 +21,15 @@ TODO: qui détecte qu’une tx non incluse devient invalide (ex: parce que son a
 
 **Local data:**
 See https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py
-T, t0, F
-queue of blocks to process
-graph of recent blocks
-incremental_graph: head (unsettled blocks) of G
-tsort_incr_graph
-direct_incompatibility_graph
-constraint_graph
-compatibility_graph
-current_references
-blockclique
-cliques
-last_removed_final
+- T, t0, F
+- queue of blocks to process
+- graph of recent blocks
+- incremental_graph: head (unsettled blocks) of G
+- tsort_incr_graph
+- direct_incompatibility_graph
+- constraint_graph
+- compatibility_graph
+- current_references
+- blockclique
+- cliques
+- last_removed_final
