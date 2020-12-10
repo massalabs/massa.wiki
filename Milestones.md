@@ -45,7 +45,8 @@ Block reception:
   - if not, just store the hash in a limited size blacklist
 
 Data structures:
-
+  - Vec<Hashmap<Hash, Block>> where each of the  T elements of the vec represents a thread
+  - graph library (find one, add anything missing to its upstream)
 
 2ème étape: consensus 
 
