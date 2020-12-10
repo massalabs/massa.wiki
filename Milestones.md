@@ -40,5 +40,5 @@ When a node creates a block, it shares it with all peers, who verify the block p
 **v1.4: smart contracts**
 
 
-**v2.0: Mainnet: Q3 2022**
+**v2.0: Mainnet: Q2 2022**
 
