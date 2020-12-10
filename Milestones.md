@@ -49,7 +49,7 @@ Data structures:
   - Vec<Hashmap<Hash, Block>> where each of the  T elements of the vec represents a thread
 
 
-**2ème étape: consensus**
+**2ème étape: consensus rule**
   - graph library (find one, add anything missing to its upstream)
   - implement the consensus rule of Blockclique (voir https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py)
 
