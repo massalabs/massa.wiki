@@ -7,7 +7,7 @@
 - [Block description](https://gitlab.com/massalabs/massa-network/-/wikis/What-is-a-block-%3F)
 
 ## Data structure
-- [Block](https://gitlab.com/massalabs/massa-network/-/wikis/Block-structure)
+- [Data structure](https://gitlab.com/massalabs/massa-network/-/wikis/Block-structure)
 
 ## Milestones
 - [Milestones](https://gitlab.com/massalabs/massa-network/-/wikis/Milestones)
