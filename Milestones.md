@@ -12,6 +12,24 @@ When a node creates a block, it shares it with all peers, who verify the block p
 - CLI API: query blocks, blockclique, current refs, anything useful for debug
 
 
+1ère étape:
+
+Config:
+- Genesis blocks
+- Start time
+- Nodes (addresses)
+
+Selection:
+
+
+Block creation:
+
+Block reception:
+
+Data structures:
+
+
+
 **v0.2: Nodes join through full download and verify**
 
 
