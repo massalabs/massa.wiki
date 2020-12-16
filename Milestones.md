@@ -75,6 +75,8 @@ Download the blocks from the set of trusted peers. Connect to nodes and listen b
 
 **v0.3: Ledger, transaction emission, pool and verification**
 
+Storage, ...
+
 **v0.4: PoS Selection: rolls, snapshots, random seeding**
 
 **v0.5: Remote API**
