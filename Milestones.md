@@ -54,15 +54,24 @@ Data structures:
   - implement the consensus rule of Blockclique (voir https://gitlab.com/blockclique/blockclique/-/blob/master/blockclique_pos/block_graph.py)
 
 
-**3ème étape: CLI API système de query en direct du node**
+**3ème étape: CLI API: système de query en direct du node**
+Should include everything so that we can make a block explorer. Ideally, we should be able to reuse the block explorer from the demo (https://pos.blockclique.io/#explorer) at first.
+see: https://github.com/sebastien-forestier/blockclique_webapp/blob/master/script/posapi.py
 
- 
+Should include:
+- get_last_block : return last block (hash, creation node, thread, parents)
+- get_block : get block from hash (hash, creation node, thread, parents)
+- get_node : get node from publickey (blocks created)
+
+When transactions are implemented:
+- get_balance : return balance of an account from publickey
+- get_transation : return the transaction from it's hash (amount, tx fee, from_address, to_address, timestamp, signature, thread, status)
 
 **v0.2: Nodes join through full download and verify**
-
+Uses a minimal version at first where we fully trust some peers.
+Download the blocks from the set of trusted peers. Connect to nodes and listen broadcasted blocks.
 
 **v0.3: Ledger, transaction emission, pool and verification**
-
 
 **v0.4: PoS Selection: rolls, snapshots, random seeding**
 
