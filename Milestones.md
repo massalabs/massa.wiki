@@ -55,6 +55,7 @@ Data structures:
 
 
 **3ème étape: CLI API: système de query en direct du node**
+
 Should include everything so that we can make a block explorer. Ideally, we should be able to reuse the block explorer from the demo (https://pos.blockclique.io/#explorer) at first.
 see: https://github.com/sebastien-forestier/blockclique_webapp/blob/master/script/posapi.py
 
@@ -68,6 +69,7 @@ When transactions are implemented:
 - get_transation : return the transaction from it's hash (amount, tx fee, from_address, to_address, timestamp, signature, thread, status)
 
 **v0.2: Nodes join through full download and verify**
+
 Uses a minimal version at first where we fully trust some peers.
 Download the blocks from the set of trusted peers. Connect to nodes and listen broadcasted blocks.
 
