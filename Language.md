@@ -1,0 +1,6 @@
+- Node : peer, participant
+- User : customer
+- Block : contains transactions emitted by users
+- Slot : Blocks are emitted in slots
+- Verify : Blocks are verified (signature, transactions, ...)
+- Transaction : Coins transferred from one user to another, transactions are broadcasted to the network
