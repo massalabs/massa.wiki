@@ -5,6 +5,7 @@
 - [Peer banning management](https://gitlab.com/massalabs/massa-network/-/wikis/Peer-banning-management)
 - [Trace format](https://gitlab.com/massalabs/massa-network/-/wikis/Trace-format)
 - [Block description](https://gitlab.com/massalabs/massa-network/-/wikis/What-is-a-block-%3F)
+- [Language](https://gitlab.com/massalabs/massa-network/-/wikis/Language)
 
 ## Data structure
 - [Data structure](https://gitlab.com/massalabs/massa-network/-/wikis/Data-structure)
