@@ -9,6 +9,7 @@
 
 ## Data structure
 - [Data structure](https://gitlab.com/massalabs/massa-network/-/wikis/Data-structure)
+- [How to compare blocks](https://gitlab.com/massalabs/massa-network/-/wikis/Block-comparison)
 
 ## Algorithms
 
