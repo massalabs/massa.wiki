@@ -14,3 +14,6 @@
 ## Algorithms
 
 - [IK_GPX efficient maxclique search](https://gitlab.com/massalabs/massa-network/-/wikis/IK_GPX-algorithm-for-finding-maximal-cliques)
+
+## In the future
+- [Some optimization ideas](https://gitlab.com/massalabs/massa-network/-/wikis/Future-optimization-ideas)
