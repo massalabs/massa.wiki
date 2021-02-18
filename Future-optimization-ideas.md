@@ -7,3 +7,7 @@
 ## Consensus
 
 * optimize Optimize DependencyWaitingBlocks::get_old (see #110)
+
+## Api
+
+* When the API asks for a block slot range, it asks consensus then Storage if available, and combine the results. This could be optimized to avoid calling consensus and/or storage depending on the slot number vs the current slot (see #141)
