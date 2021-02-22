@@ -7,6 +7,7 @@
 ## Consensus
 
 * optimize Optimize DependencyWaitingBlocks::get_old (see #110)
+* maybe generalize parts of misc collections, if you have a great idea.
 
 ## Api
 
