@@ -6,7 +6,7 @@ Vec\<T\>:
 
 | Field  | Encoding  |
 |---|---|
-| len | VarInt(usize) |
+| len | {VarInt(usize)} |
 | T x Vec.len()| T encoding |
 
 IpAddr:
@@ -18,13 +18,13 @@ IpAddr:
 String:
 | Field  | Encoding  |
 |---|---|
-| len | VarInt(usize) |
+| len | {VarInt(usize)} |
 | content | [u8, LEN] |
 
 Integers:
 | Field  | Encoding  |
 |---|---|
-| value | VarInt |
+| value | {VarInt(int)} |
 
 Massa struct:
 
