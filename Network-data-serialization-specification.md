@@ -9,7 +9,7 @@ Vec\<T\>:
 | len | VarInt(usize) |
 | T x Vec.len()| T encoding |
 
-IpAddr
+IpAddr:
 | Field  | Encoding  |
 |---|---|
 | type | {0} for V4, {1} for V6 |
@@ -21,36 +21,36 @@ String:
 | len | VarInt(usize) |
 | content | [u8, LEN] |
 
-Integers
+Integers:
 | Field  | Encoding  |
 |---|---|
 | value | VarInt |
 
 Massa struct:
 
-Hash
+Hash:
 | Field  | Encoding  |
 |---|---|
 | value | [u8; HASH_SIZE_BYTES] |
 
-PublicKey
+PublicKey:
 | Field  | Encoding  |
 |---|---|
 | value | [u8; PUBLIC_KEY_SIZE_BYTES] |
 
-Signature
+Signature:
 | Field  | Encoding  |
 |---|---|
 | value | [u8; SIGNATURE_SIZE_BYTES] |
 
-Operations::Transaction
+Operations::Transaction:
 | Field  | Encoding  |
 |---|---|
 | Transaction| {1u8} |
 | TransactionContent| {TransactionContent} |
 | Signature| {Signature} |
 
-TransactionContent
+TransactionContent:
 | Field  | Encoding  |
 |---|---|
 | expire_slot| {VarInt(u64)} |
@@ -59,13 +59,13 @@ TransactionContent
 | amount| {VarInt(u64)} |
 | fee| {VarInt(Signature)}
 
-Slot
+Slot:
 | Field  | Encoding  |
 |---|---|
 | period | {VarInt(u64)} |
 | thread | {u8} |
 
-BlockHeader
+BlockHeader:
 | Field  | Encoding  |
 |---|---|
 | creator| {PublicKey} |
@@ -77,7 +77,7 @@ BlockHeader
 | out_ledger_hash|{Hash} |
 | operation_merkle_root |{Hash}|
 
-Block
+Block:
 | Field  | Encoding  |
 |---|---|
 | header| {BlockHeader} |
@@ -85,7 +85,7 @@ Block
 | \<Operation\>| {Operation}|
 | signature| {Signature}|
 
-EndorsementContent
+EndorsementContent:
 | Field  | Encoding  |
 |---|---|
 | thread_number| {VarInt(u32)} |
@@ -93,7 +93,7 @@ EndorsementContent
 | block_hash| {Hash}|
 | endorser_roll_number| {VarInt(u32)}|
 
-NodeId
+NodeId:
 | Field  | Encoding  |
 |---|---|
 | value | [u8; PUBLIC_KEY_SIZE_BYTES] |
