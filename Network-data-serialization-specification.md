@@ -100,7 +100,6 @@ Message::HandshakeInitiation:
 |---|---|
 | HandshakeInitiation| {1u8} |
 | public_key| {PublicKey} |
-| TransactionContent| {TransactionContent} |
 | random_bytes| [u8; HANDSHAKE_RANDOMNES_SIZE_BYTES] |
 
 Message::HandshakeReply:
@@ -131,4 +130,4 @@ Message::PeerList:
 |---|---|
 | PeerList| {6u8} |
 | vec len| {VarInt(usize)} |
-| IpAddr| {IpAddr} |
+| \<IpAddr\>| {IpAddr} |
