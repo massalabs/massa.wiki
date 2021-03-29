@@ -12,3 +12,7 @@
 ## Api
 
 * When the API asks for a block slot range, it asks consensus then Storage if available, and combine the results. This could be optimized to avoid calling consensus and/or storage depending on the slot number vs the current slot (see #141)
+
+## Protocol
+
+* Keep a better knowledge of the internal state of nodes we are connected to, and keep them up to date. (see #202)
