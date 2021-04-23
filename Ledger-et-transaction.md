@@ -38,6 +38,7 @@ Personne qui fait fonctionner un noeud
 Configuration initiale: Contient l'état initiale du ledger au démarrage de la blockchain. A détailler. Chargé quand on crée un block génésis.
 Ledger: journal qui enregistre les montants en massa des MassaOwner appelé balance. Permet de garantir la validité des transactions.
 La blockchaine possède un ledger distribué sur la chaine car chaque block doit pouvoir le consulter quand il veut. User 5) et 6)
+Le taille du ledger ne rentre pas dans la RAM.
 
 UserAddress: Address unique qui identifie un User dans les transactions le Hash de la clé public.
 L'adresse identifie sans ambiguité le thread auquel elle appartient
