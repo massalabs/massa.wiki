@@ -141,6 +141,11 @@ Quand un node reçoit une nouvelle transaction il réalise le processus suivant:
  * il stocke la transaction dans son pool de transaction en attente.
  * Si il n'y a plus de place dans le pool j'élime celle qui on le fee / par la taille (num::rational) le plus bas.
 
+### Supression d'une transaction du transactoin pool:
+Les 2 conditions pour éliminer une transcation du pool:
+ * la période de fin de validité devient inférieur ou égale à la période du dernier block final de son thread.
+ * Si un block final de son thread la incluse et executée.
+
 #### Ajout des transaction à un block créé:
 Quand un node doit créer un block il ajoute des transaction à celui-ci.
 Le processus d'ajout des transactions à un block est le suivant:
