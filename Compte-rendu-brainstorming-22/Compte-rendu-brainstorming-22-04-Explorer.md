@@ -1,4 +1,3 @@
-# Compte rendu brainstorming 22/04 - Explorer
 
 ## Personnas
 - émetteurs de transaction
