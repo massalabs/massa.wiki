@@ -139,12 +139,12 @@ Quand un node reçoit une nouvelle transaction il réalise le processus suivant:
  * il vérifie la validité de la transaction: Si la période de fin de validité d'une tx est inférieure ou égale à la période du bloc final le plus récent du thread de la transaction, alors la transaction est invalide.
  * il l'envoye à l'ensemble des peers auquels il est connecté via le mécanisme de Gossip actuel. Ce process ne doit pas bloquer la suite du traitement.
  * il stocke la transaction dans son pool de transaction en attente.
- * Si il n'y a plus de place dans le pool j'élime celle qui on le fee / par la taille (num::rational) le plus bas.
 
 ### Supression d'une transaction du transaction pool:
 Les 2 conditions pour éliminer une transcation du pool:
  * la période de fin de validité devient inférieur ou égale à la période du dernier block final de son thread.
  * Si un block final de son thread la incluse et executée.
+ * Si il n'y a plus de place dans le pool j'élime celle qui on le fee / par la taille (num::rational) le plus bas.
 
 #### Ajout des transaction à un block créé:
 Quand un node doit créer un block il ajoute des transaction à celui-ci.
