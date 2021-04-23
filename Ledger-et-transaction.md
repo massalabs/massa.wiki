@@ -79,7 +79,7 @@ Transaction valide: une transaction hors bloc est valide quand:
  * dès que la balance d'une adresse est égale à zéro elle est supprimé du ledger.
 
 #### Ecriture dans le ledger:
-Comme les blocks supprimé au bout d'un moment, le ledger ne peut pas être recalculé.
+Comme les blocks sont supprimés au bout d'un moment, le ledger ne peut pas être recalculé.
 Une version est donc gardé compatible avec les block présents.
 * Nécessité de conserver l'état complet du ledger thread N en sortie du bloc final le plus récent de active_blocks dans le thread N
 * La balance de n'importe quelle adresse en entrée ou sortie d'un bloc postérieur peut ensuite être effectuée en parcourant le graphe et appliquant les modifs des blocs sur la balance de l'adresse que l'on regarde
