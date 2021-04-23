@@ -1,4 +1,3 @@
-
 User stories générales:
 En tant que MassaOwner, je peux que les opérations de la blockchaine ne soit pas centraliée afin de garantir son indépendance.
 
@@ -139,22 +138,16 @@ Quand un node reçoit une nouvelle transaction il réalise le processus suivant:
  * il vérifie la validité de la transaction: Si la période de fin de validité d'une tx est inférieure ou égale à la période du bloc final le plus récent du thread de la transaction, alors la transaction est invalide.
  * il l'envoye à l'ensemble des peers auquels il est connecté via le mécanisme de Gossip actuel. Ce process ne doit pas bloquer la suite du traitement.
  * il stocke la transaction dans son pool de transaction en attente.
- * Si il n'y a plus de place dans le pool j'élime celle qui on le fee / par la taille (rational.fraction()) le plus bas.
+ * Si il n'y a plus de place dans le pool j'élime celle qui on le fee / par la taille (num::rational) le plus bas.
 
 #### Ajout des transaction à un block créé:
 Quand un node doit créer un block il ajoute des transaction à celui-ci.
 Le processus d'ajout des transactions à un block est le suivant:
  * Seule les transactions dont l'émeteur appartient au même thread peut être ajouté au block créé.
- * le node trie les transactions du même thread qui sont dans le pool par fee / par la taille (num::rational) du plus haut au le plus bas
- * Le ledger d'entrée du nouveau block, issue des bests parent utilisé pour créer le block est calculé pour valider la transaction.
+ * le node trie les transactions du même thread qui sont dans le pool par fee / par la taille (num::rational) du plus haut au le plus bas. Pour chaque tx:
  * 1 - filterer les tx du pool: garder celles du thread où le bloc va être créé
  * 2 - les trier par fee / par la taille (num::rational) du plus haut au plus bas + privilégie les tx qui le concernent en premier
  * 3 - parcourir dans cet ordre, pour chaque tx tant qu'il y a de la place dans le bloc:
   * vérifier si appender la tx au bloc la rendrait invalide (cf regles vérification de la validité d'une transaction au sein d'un bloc) => skip
   * si ok, appender la tx à notre bloc et mise à jour du ledger courant.
  * A la fin le block est créé et propagé comme actuellement.
-
-
-
-
-
