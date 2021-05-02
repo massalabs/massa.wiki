@@ -17,3 +17,7 @@
 
 ## In the future
 - [Some optimization ideas](https://gitlab.com/massalabs/massa-network/-/wikis/Future-optimization-ideas)
+
+## Research ideas
+
+- [Account number based ledger](https://gitlab.com/massalabs/massa-network/-/wikis/Account-number-based-ledger)
