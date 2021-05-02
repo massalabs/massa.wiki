@@ -159,4 +159,4 @@ The operation is invalid if any of the accounts do not exist from the point of v
 
 Consequences:
 
-* the size of a transaction drops from 33 + 8 + 32 + 8 + 64 = 145 bytes to 9 + 8 + 9 + 8 + 64 = 98 bytes
+* the size of a transaction drops from 33 + 8 + 32 + 8 + 64 = 145 bytes to 9 + 8 + 9 + 8 + 64 = 98 bytes or less if varints are used
