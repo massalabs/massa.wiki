@@ -105,7 +105,7 @@ Consequences:
 
 ### DeleteAccount
 
-Account holders can delete their accounts.
+Account holders can delete their accounts. If they were holding rolls, those rolls are freed.
 
 Structure:
 
@@ -123,14 +123,16 @@ size = 9 + 8 + 10 + 64 = 91 bytes
 
 `signature` is signed by the holder of the account to be deleted.
 
-If `fee > storage_deposit + balance` the operation is invalid.
+If `fee > storage_deposit + (freed_rolls) + balance` the operation is invalid.
 If `target_account_id̀` is set to a non-existing account ID from the point of view of the block before executing the operation, the operation is invalid.
 
 When this operation is executed in a block of thread `tau = account_id.thread`:
 
 * `fee` is credited to the block producer
 
-* `storage_deposit + balance - fee` is credited to `target_account_id` if defined. If not defined, this amount is burned.
+* Rolls held by the account are freed
+
+* `storage_deposit + (freed_rolls) + balance - fee` is credited to `target_account_id` if defined. If not defined, this amount is burned.
 
 * the account is removed from the ledger of its thread. Its index will never be reused.
 
