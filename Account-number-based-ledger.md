@@ -51,7 +51,7 @@ Consequences:
 
 ## Operations
 
-All operations published by a sender account will end up in blocks belonging to the sender account.
+All operations published by a sender account will end up in blocks belonging to the sender account thread.
 
 ### CreateAccount
 
