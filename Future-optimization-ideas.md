@@ -1,13 +1,11 @@
 ## Storage
 
-* batch multiple write operations in single transaction (see #154)
-* do something better when storage limit is reached: currently every add_block will cause one block deletion. Maybe batch deletions in a separate "cleanup" task...
 
+## Pool
 
-## Consensus
+* when we remove final (still valid) operations from pool, they can be sent to us again, taking useless space and being propagated uselessly
 
-* optimize Optimize DependencyWaitingBlocks::get_old (see #110)
-* maybe generalize parts of misc collections, if you have a great idea.
+* flooding with high fee operations will fill the pool and DDoS
 
 ## Api
 
@@ -15,4 +13,4 @@
 
 ## Protocol
 
-* Keep a better knowledge of the internal state of nodes we are connected to, and keep them up to date. (see #202)
+* danger of flooding/announcing block knowledge to prevent a node from receiving/sending blocks
