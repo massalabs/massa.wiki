@@ -1,5 +1,8 @@
 ## Storage
 
+## Consensus
+
+* double staking
 
 ## Pool
 
