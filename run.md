@@ -70,4 +70,4 @@ Please wait until the directories are built before moving to the next step.
 
 ## Next step
 
--   [Creating a wallet](wallet.md)
+-   [Creating a wallet](https://github.com/massalabs/massa/wiki/wallet)
