@@ -135,7 +135,7 @@ Returns operations information associated to a given list of operations' IDs.
     "is_final": Boolean,
     "operation": {
       "content": {
-        "expire_period": Number,
+        "expire_period": Number,// after that period, the operation become invalid forever
         "fee": String, // represent an Amount in coins
         "op": {
           "Transaction": {
