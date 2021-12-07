@@ -63,4 +63,4 @@ operation to be made routable.
     you have to register with your Discord account. Write something in the
     `testnet-rewards-registration` channel of our
     [Discord](https://discord.com/invite/massa) and our bot will DM you
-    instructions. More info here: [Testnet rewards program](testnet_rules.md)
+    instructions. More info here: [Testnet rewards program](https://github.com/massalabs/massa/wiki/testnet_rules)
