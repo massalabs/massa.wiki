@@ -69,4 +69,4 @@ click `Save wallet`, and next time directly do `Load wallet`.
 
 ## Next step
 
--   [Staking](staking.md) your coins to receive rewards.
+-   [Staking](https://github.com/massalabs/massa/wiki/staking) your coins to receive rewards.
