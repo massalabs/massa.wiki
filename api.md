@@ -10,9 +10,10 @@ locally running `massa-node`):
 curl -X POST -H "Content-Type: application/json" -d '{"jsonrpc": "2.0", "method": "stop_node", "id": 123 }' 127.0.0.1:33034
 ```
 
-Endpoints are organised in 2 authorisations levels:
+Endpoints are organized in 2 authorizations levels:
 
-## **Public** API, a.k.a. _"user mode"_ endpoints (running by default on `[::]:33035`)
+## **Public** API
+_a.k.a. **"user mode"** endpoints (running by default on `[::]:33035`)_
 
 ### `get_status`
 
@@ -27,7 +28,7 @@ slot, timestamp), clique count, connected nodes count.
  {
   "algo_config": {
     "block_reward": String, // represent an Amount in coins
-    "delta_f0": Number, // Used to compute finality thresold
+    "delta_f0": Number, // Used to compute finality threshold
     "end_timestamp": null or Number, // millis since 1970-01-01 (only in tesnets)
     "genesis_timestamp": Number, // millis since 1970-01-01
     "operation_validity_periods": Number,
@@ -398,7 +399,8 @@ pool.
 [String], // Operation ids
 ```
 
-## **Private** API, a.k.a. _"manager mode"_ endpoints (running by default on `127.0.0.1:33034`)
+## **Private** API
+_a.k.a. **"manager mode"** endpoints (running by default on `127.0.0.1:33034`)_
 
 ### `stop_node`
 
