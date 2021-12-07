@@ -92,4 +92,4 @@ wallet_info
 
 ## Next step
 
--   [Routability tutorial](routability.md) (Optionnal)
+-   [Routability tutorial](https://github.com/massalabs/massa/wiki/routability) (Optionnal)
