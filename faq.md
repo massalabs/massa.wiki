@@ -176,6 +176,17 @@ won't have any advantage over the others by doing that.
 No, as long as you have at least 1 roll, further roll purchases won't
 change your score.
 
+### I can't register with the Discord bot because the node ID is already used
+
+If you changed your staking key, you
+need to register again with the bot using the
+`node_testnet_rewards_program_ownership_proof` command.
+But if you kept the same install, the bot will return the following error message:
+"This node ID is already used or has already been used, please use another one!".
+To solve this, you need to generate a new node ID. Stop your node and
+delete the `node_privkey.key` file in `massa-node/config`.
+You can then start your node again and you will have a new node ID.
+
 ## Common issues
 
 ### Ping too high issue
