@@ -1,5 +1,3 @@
-# FAQ
-
 ## General questions
 
 ### What are the hardware requirements?
