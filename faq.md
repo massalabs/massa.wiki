@@ -54,10 +54,10 @@ API, and 33035 for the new public API (API v2).
 ### How to restart the Node?
 
 -   Ubuntu : ctrl + c for killing the process and
-    `RUST_BACKTRACE=full cargo run --release |& tee logs.txt`
+    cargo run --release |& tee logs.txt`
 -   Windows : ctrl + c for killing the process and `cargo run --release`
 -   Mac Os : ctrl + c for killing the process and
-    `RUST_BACKTRACE=full cargo run --release > logs.txt 2>&1`
+    cargo run --release > logs.txt 2>&1`
 
 ## Balance and wallet
 
