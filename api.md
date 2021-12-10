@@ -53,8 +53,6 @@ slot, timestamp), clique count, connected nodes count.
   },
   "current_cycle": Number,
   "current_time": Number, // millis since 1970-01-01
-  "delta_f0": Number, // Used to compute finality thresold
-  "genesis_timestamp": Number, // millis since 1970-01-01
   "last_slot": {
     "period": Number,
     "thread": Number
@@ -76,10 +74,6 @@ slot, timestamp), clique count, connected nodes count.
     "endorsement_count": Number,
     "operation_count": Number
   },
-  "roll_price": String, // represent an Amount in coins
-  "t0": Number,
-  "thread_count": Number,
-  "version": String
 }
 ```
 
