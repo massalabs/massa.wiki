@@ -9,8 +9,8 @@ For project announcements, we mainly use
 -   [Running a node](docs/run.md)
 -   [Creating a wallet](docs/wallet.md)
 -   [Staking](docs/staking.md)
--   [Routability tutorial](docs/routability.md) (Optionnal)
--   [Testnet rewards program](docs/testnet_rules.md) (Optionnal)
+-   [Routability tutorial](docs/routability.md) (Optional)
+-   [Testnet rewards program](docs/testnet_rules.md) (Optional)
 
 ## More tutorials
 
