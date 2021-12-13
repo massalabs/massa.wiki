@@ -8,7 +8,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 - [Presentation of massa](https://medium.com/@unlimitedmolotnorilsk/massa-decentralization-is-unavoidable-6f903f7500da)
 
-## Tutorials for setting up a node
+## Setting up a node
 
 - [French article and tutorial to launch a node using a VPS](https://www.muchco.in/academy/tutoriel-creation-noeud-massa)
 - [French tutorial to launch a node using a VPS](https://medium.com/@bouqsi/lancer-un-node-chez-massa-labs-8da7e01738c)
@@ -16,7 +16,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [English tutorial to launch a node using a VPS(outdated)](https://mycryptobit99.medium.com/massa-node-setup-guide-e238c45275ac)
 - [Script which sets up a node](https://github.com/WeVouT/massa)
 
-## Bots to track activity of the nodes
+## Tracking the activity of a node
 
 - [Telegram Bot to track your node activity](https://t.me/massacheck_bot)
 - [Telegram Bot to track nodes' locations](https://t.me/hekumatiarubot)
