@@ -5,28 +5,28 @@ For project announcements, we mainly use
 
 ## Tutorials to follow to join the testnet
 
--   [Installing a node](docs/install.md)
--   [Running a node](docs/run.md)
--   [Creating a wallet](docs/wallet.md)
--   [Staking](docs/staking.md)
--   [Routability tutorial](docs/routability.md) (Optional)
--   [Testnet rewards program](docs/testnet_rules.md) (Optional)
+-   [Installing a node](https://github.com/massalabs/massa/wiki/install)
+-   [Running a node](https://github.com/massalabs/massa/wiki/run)
+-   [Creating a wallet](https://github.com/massalabs/massa/wiki/wallet)
+-   [Staking](https://github.com/massalabs/massa/wiki/staking)
+-   [Routability tutorial](https://github.com/massalabs/massa/wiki/routability) (Optional)
+-   [Testnet rewards program](https://github.com/massalabs/massa/wiki/testnet_rules) (Optional)
 
 ## More tutorials
 
--   [Updating the node](docs/update.md)
--   [Sending transactions](docs/transaction.md)
+-   [Updating the node](https://github.com/massalabs/massa/wiki/update)
+-   [Sending transactions](https://github.com/massalabs/massa/wiki/transaction)
 
 ## Documentation and resources
 
--   [API](docs/api.md)
--   [Concurrency](docs/concurrency.md)
--   [Tutorials and resources from the community](docs/community_ressources.md)
+-   [API](https://github.com/massalabs/massa/wiki/api)
+-   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
+-   [Tutorials and resources from the community](https://github.com/massalabs/massa/wiki/community_ressources)
 
-## [FAQ](docs/faq.md) and Troubleshooting
+## [FAQ](https://github.com/massalabs/massa/wiki/faq) and Troubleshooting
 
 You'll find answers to common issues and questions regarding the Massa
-protocol in the [FAQ](docs/faq.md).
+protocol in the [FAQ](https://github.com/massalabs/massa/wiki/faq).
 
 Don't hesitate to ask questions in the
 [Discord](https://discord.com/invite/massa) testnet channel.
