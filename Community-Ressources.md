@@ -13,6 +13,10 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [French article and tutorial to launch a node using a VPS](https://www.muchco.in/academy/tutoriel-creation-noeud-massa)
 - [French tutorial to launch a node using a VPS](https://medium.com/@bouqsi/lancer-un-node-chez-massa-labs-8da7e01738c)
 - [French security best practices article](https://medium.com/@bouqsi/security-best-practices-si-vous-lancez-un-node-validateur-99f44b520f84)
+
+- [Russian language article and tutorial to launch a node using a VPS](https://teletype.in/@letskynode/Massa)
+- [Spanish tutorial to launch a node](https://medium.com/@massaesp/gu%C3%ADa-automatica-de-como-crear-un-nodo-para-linux-c657a976ea36)
+
 - [English tutorial to launch a node using a VPS (outdated)](https://mycryptobit99.medium.com/massa-node-setup-guide-e238c45275ac)
 - [Script which sets up a node](https://github.com/WeVouT/massa)
 
@@ -22,4 +26,4 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [Telegram Bot to track node activity and network statistics](https://t.me/hekumatiarubot)
 - [Website to monitor your node](https://paranormal-brothers.com/massa/)
 - [Another website to monitor your node](https://grafana-massa.trend-deposits.com/d/MLcl7dt7k/massa-overview?orgId=2)
-- [Script to monitor faulty block of your node](https://github.com/WeVouT/massa/tree/main/monitor)
+- [Script to monitor faulty blocks of your node](https://github.com/WeVouT/massa/tree/main/monitor)
