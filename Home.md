@@ -21,7 +21,7 @@ For project announcements, we mainly use
 
 -   [Updating the node](https://github.com/massalabs/massa/wiki/update)
 -   [Sending transactions](https://github.com/massalabs/massa/wiki/transaction)
--   [Tutorials and resources from the community](https://github.com/massalabs/massa/wiki/community_ressources)
+-   [Tutorials and resources from the community](https://github.com/massalabs/massa/wiki/Community-Ressources)
 
 ## [FAQ](https://github.com/massalabs/massa/wiki/faq) and Troubleshooting
 
