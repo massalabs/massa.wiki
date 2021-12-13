@@ -3,6 +3,11 @@
 For project announcements, we mainly use
 [Telegram](https://t.me/massanetwork), and we also have a [Twitter](https://twitter.com/MassaLabs) account.
 
+## Documentation and resources
+
+-   [API](https://github.com/massalabs/massa/wiki/api)
+-   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
+
 ## Tutorials to follow to join the testnet
 
 -   [Installing a node](https://github.com/massalabs/massa/wiki/install)
@@ -16,11 +21,6 @@ For project announcements, we mainly use
 
 -   [Updating the node](https://github.com/massalabs/massa/wiki/update)
 -   [Sending transactions](https://github.com/massalabs/massa/wiki/transaction)
-
-## Documentation and resources
-
--   [API](https://github.com/massalabs/massa/wiki/api)
--   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
 -   [Tutorials and resources from the community](https://github.com/massalabs/massa/wiki/community_ressources)
 
 ## [FAQ](https://github.com/massalabs/massa/wiki/faq) and Troubleshooting
