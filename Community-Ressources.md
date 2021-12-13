@@ -18,8 +18,8 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 ## Tracking the activity of a node
 
-- [Telegram Bot to track your node activity](https://t.me/massacheck_bot)
-- [Telegram Bot to track nodes' locations](https://t.me/hekumatiarubot)
+- [Telegram Bot to track node activity](https://t.me/massacheck_bot)
+- [Telegram Bot to track node activity and network statistics](https://t.me/hekumatiarubot)
 - [Website to monitor your node](https://paranormal-brothers.com/massa/)
 - [Another website to monitor your node](https://grafana-massa.trend-deposits.com/d/MLcl7dt7k/massa-overview?orgId=2)
 - [Script to monitor faulty block of your node](https://github.com/WeVouT/massa/tree/main/monitor)
