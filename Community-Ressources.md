@@ -2,7 +2,7 @@
 
 The Massa community is growing and we want to thank everyone who is participating in the project. Some members created useful tutorials and resources and deserve to be credited for it. In this document, we are gathering links of the latest creations.
 
-**Please note, these are unofficial and not frequently checked by the core members. Some might be outdated or miss important information. We will always encourage people to go through the official installation process and tutorials. Indeed, it's more secure and allow us to be reactive for updates and others changes or correction. Always be careful while visiting an outside link.**
+**Please note, these are unofficial and not frequently checked by the core members. Some might be outdated or miss important information. For security reasons, we encourage you to go through the official installation process and tutorials or trusted parties. As always, use your best judgment when visiting third party links.**
 
 ## Articles about Massa
 
