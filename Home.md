@@ -1,4 +1,4 @@
-Welcome to the massa wiki!
+# Welcome to the Massa wiki!
 
 For project announcements, we mainly use
 [Telegram](https://t.me/massanetwork), and we also have a [Twitter](https://twitter.com/MassaLabs) account.
@@ -16,6 +16,12 @@ For project announcements, we mainly use
 
 -   [Updating the node](docs/update.md)
 -   [Sending transactions](docs/transaction.md)
+
+## Documentation and resources
+
+-   [API](docs/api.md)
+-   [Concurrency](docs/concurrency.md)
+-   [Tutorials and resources from the community](docs/community_ressources.md)
 
 ## [FAQ](docs/faq.md) and Troubleshooting
 
