@@ -8,7 +8,7 @@ For project announcements, we mainly use
 -   [API](https://github.com/massalabs/massa/wiki/api)
 -   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
 
-## Tutorials to follow to join the testnet
+## Tutorials to join the testnet
 
 -   [Installing a node](https://github.com/massalabs/massa/wiki/install)
 -   [Running a node](https://github.com/massalabs/massa/wiki/run)
