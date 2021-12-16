@@ -26,3 +26,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [Website to monitor your node](https://paranormal-brothers.com/massa/)
 - [Another website to monitor your node](https://grafana-massa.trend-deposits.com/d/MLcl7dt7k/massa-overview?orgId=2)
 - [Script to monitor faulty blocks of your node](https://github.com/WeVouT/massa/tree/main/monitor)
+
+## Miscellaneous
+
+- [Telegram Bot answering FAQs](https://t.me/paramassa_bot)
