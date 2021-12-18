@@ -42,7 +42,7 @@ Every time the Blockclique changes, Consensus calls `ExecutionCommandSender::blo
 ## SCE setup
 
 The SCE (ExecutionWorker) carries:
-* a VM (that also includes a CSS-final ledger and a slot history)
+* a VM (that also includes a CSS-final ledger and a active slot history)
 * a `last_final_slot` cursor pointing to the latest executed SCE-final slot
 * a `last_active_slot` cursor pointing to the latest executed slot
 * an `ordered_pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
@@ -50,7 +50,7 @@ The SCE (ExecutionWorker) carries:
 ## SCE: processing Blockclique change notifications
 
 When the SCE receives a Blockclique change notification from the CSS with parameters `new_css_final_blocks` and `blockclique_blocks`:
-* reset the VM to its latest SCE-final state by clearing its slot history. Note that this is sub-optimal
+* reset the VM to its latest SCE-final state by clearing its active slot history. Note that this is sub-optimal
 * set `last_active_slot = last_final_slot` 
 * extend `ordered_pending_css_final_blocks` with `new_css_final_blocks` (keep it sorted by increasing slot number)
 * set `reached_non_sce_final_slot=false`
