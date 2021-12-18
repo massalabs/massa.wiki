@@ -45,7 +45,7 @@ The SCE (ExecutionWorker) carries:
 * a VM (that also includes a CSS-final ledger and a active slot history)
 * a `last_final_slot` cursor pointing to the latest executed SCE-final slot
 * a `last_active_slot` cursor pointing to the latest executed slot
-* an `pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
+* a `pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
 
 ## SCE: processing Blockclique change notifications
 
