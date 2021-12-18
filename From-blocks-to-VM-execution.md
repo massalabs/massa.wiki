@@ -54,7 +54,7 @@ When the SCE receives a Blockclique change notification from the CSS with parame
 * set `last_active_slot = last_final_slot` 
 * extend `ordered_pending_css_final_blocks` with `new_css_final_blocks` (keep it sorted by increasing slot number)
 * set `reached_non_sce_final_slot=false`
-* iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot at the current timestamp
+* iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot at the current timestamp (included)
   * if `reached_non_sce_final_slot == false`:
     * if there is a block B at slot S in `ordered_pending_css_final_blocks`:
       * call the VM to execute the SCE-final block B at slot S
