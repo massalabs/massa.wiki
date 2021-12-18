@@ -45,28 +45,28 @@ The SCE (ExecutionWorker) carries:
 * a VM (that also includes a CSS-final ledger and a active slot history)
 * a `last_final_slot` cursor pointing to the latest executed SCE-final slot
 * a `last_active_slot` cursor pointing to the latest executed slot
-* an `ordered_pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
+* an `pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
 
 ## SCE: processing Blockclique change notifications
 
 When the SCE receives a Blockclique change notification from the CSS with parameters `new_css_final_blocks` and `blockclique_blocks`:
 * reset the VM to its latest SCE-final state by clearing its active slot history. Note that this is sub-optimal
 * set `last_active_slot = last_final_slot` 
-* extend `ordered_pending_css_final_blocks` with `new_css_final_blocks` (keep it sorted by increasing slot number)
+* extend `pending_css_final_blocks` with `new_css_final_blocks`
 * set `reached_non_sce_final_slot=false`
 * iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot at the current timestamp (included)
   * if `reached_non_sce_final_slot == false`:
-    * if there is a block B at slot S in `ordered_pending_css_final_blocks`:
+    * if there is a block B at slot S in `pending_css_final_blocks`:
       * call the VM to execute the SCE-final block B at slot S
-      * remove B from `ordered_pending_css_final_blocks`
+      * remove B from `pending_css_final_blocks`
       * set `last_active_slot = last_final_slot = S`
-    * otherwise, if there is a block in `ordered_pending_css_final_blocks` at a later period of the same thread as S:
+    * otherwise, if there is a block in `pending_css_final_blocks` at a later period of the same thread as S:
       * call the VM to execute an SCE-final miss at slot S
       * set `last_active_slot = last_final_slot = S`
     * otherwise it means that we have reached a non-SCE-final slot
       * set `reached_non_sce_final_slot = true`
   * if `reached_non_sce_final_slot == true` (from now on, slots are not SCE-final):
-    * if there is a block B at slot S in `blockclique_blocks UNION ordered_pending_css_final_blocks`:
+    * if there is a block B at slot S in `blockclique_blocks UNION pending_css_final_blocks`:
       * call the VM to execute the SCE-active block B at slot S
     * otherwise:
       * call the VM to execute an SCE-active miss at slot S
