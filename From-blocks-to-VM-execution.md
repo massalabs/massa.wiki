@@ -51,9 +51,9 @@ The SCE (ExecutionWorker) carries:
 
 When the SCE receives a Blockclique change notification from the CSS with parameters `new_css_final_blocks` and `blockclique_blocks`:
 
-First, reset the SCE state back to its latest final state:
+First, reset the SCE state back to its latest final state (note that this is sub-optimal as only invalidated slots should be reverted):
 
-* revert the VM to its latest SCE-final state by clearing its active slot history. Note that this is sub-optimal as only invalidated slots should be reverted
+* revert the VM to its latest SCE-final state by clearing its active slot history.
 * set `last_active_slot = last_final_slot`
 
 Then, process CSS-final blocks:
