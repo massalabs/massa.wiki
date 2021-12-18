@@ -1,6 +1,6 @@
 # Rationale
 
-This page describes how blocks and bytecode in the block graph are brought to the smart contract VM for execution.
+This page describes how blocks and byte-code in the block graph are brought to the smart contract VM for execution.
 
 ## Summary
 
@@ -8,21 +8,68 @@ The general idea is that the Smart Contract Engine (SCE) takes an initial SCE le
 At each one of those slots, there might be a block (either final or in the active Blockclique) containing a certain number of ExecuteSC operations, or a miss (lack of block in the slot). ExecuteSC operations within a block are tentatively executed in the order they appear in the block.
 
 Each one of those ExecuteSC operations has already spent `max_gas * gas_price + coins` from the CSS ledger so that the block creator is certain to get the gas fees (they cannot be spent in-between).
-When an ExecuteSC operation is executed on the SCE side, it immediately credits the block producer with `max_gas * gas_price` in the SCE ledger, then it credits the target address with `coins` in the SCE ledger, then it executes the bytecode inside the ExecuteSC operation.
-If bytecode execution fails (invalid bytecode or execution error), everything is reverted except the `max_gas * gas_price` credit to the block producer and `coins` are sent back to the sender on the SCE side.
+When an ExecuteSC operation is executed on the SCE side, it immediately credits the block producer with `max_gas * gas_price` in the SCE ledger, then it credits the target address with `coins` in the SCE ledger, then it executes the byte-code inside the ExecuteSC operation.
+If byte-code execution fails (invalid byte-code or execution error), everything is reverted except the `max_gas * gas_price` credit to the block producer and `coins` are sent back to the sender on the SCE side.
 
-This scheme works in theory but requires heavy optimizations in practice because not everything can be recomputed from genesis at every slot or Blockclique change, especially since old blocks are forgotten.
+This scheme works in theory but requires heavy optimizations in practice because not everything can be recomputed from genesis at every slot or Blockclique change, especially since old blocks are forgotten. Such optimizations include keeping only a final ledger on the SCE side and a list of changes caused by active blocks that can be applied to the final ledger on-the-fly.
 
 # Block sequencing
+
+## SCE vs CSS finality
+
+Block finality on the CSS side (CSS-finality) can happen in any order (see scientific paper). To ensure that final slots (blocks or misses) are taken into account in a fully sequential way on the SCE side, we introduce a stronger definition of finality on the SCE side (SCE-finality).
+
+
+```
+A slot S is SCE-final if-and-only-if all the following criteria are met:
+* all slots before B are SCE-final`
+* S either contains a CSS-final block or there is a CSS-final block in the same thread at a later period
+```
+
+That way, we ensure that once a slot becomes SCE-final, the final SCE ledger won't ever have to be rolled back because no new blocks can appear at that slot or before it.
+
+The SCE-finality of a block implies its CSS-finality but the opposite may not always be true.
 
 ## CSS: notifying SCE about Blockclique changes
 
 The Blockclique can change whenever a new block is added to the graph:
 * another maximal clique can become the new Blockclique if its fitness becomes higher than the current Blockclique's
-* an new active non-final block can be added to the Blockclique
-* blocks are removed from the Blockclique when they become final
+* an new active non-CSS-final block can be added to the Blockclique
+* blocks are removed from the Blockclique when they become CSS-final
 
-Everytime the Blockclique changes, Consensus calls `ExecutionCommandSender::blockclique_changed(..)` with the list of blocks that became final, and the list of blocks that belong to the updated Blockclique.
+Every time the Blockclique changes, Consensus calls `ExecutionCommandSender::blockclique_changed(..)` with the list of blocks that became CSS-final, and the full list of blocks that belong to the updated Blockclique.
+
+## SCE setup
+
+The SCE (ExecutionWorker) carries:
+* a VM (that also includes a CSS-final ledger and a slot history)
+* a `last_final_slot` cursor pointing to the latest executed SCE-final slot
+* a `last_active_slot` cursor pointing to the latest executed slot
+* an `ordered_pending_css_final_blocks` list of CSS-final blocks that are not yet SCE-final
 
 ## SCE: processing Blockclique change notifications
+
+When the SCE receives a Blockclique change notification from the CSS with parameters `new_css_final_blocks` and `blockclique_blocks`:
+* reset the VM to its latest SCE-final state by clearing its slot history. Note that this is sub-optimal
+* set `last_active_slot = last_final_slot` 
+* extend `ordered_pending_css_final_blocks` with `new_css_final_blocks` (keep it sorted by increasing slot number)
+* set `reached_non_sce_final_slot=false`
+* iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot at the current timestamp
+  * if `reached_non_sce_final_slot == false`:
+    * if there is a block B at slot S in `ordered_pending_css_final_blocks`:
+      * call the VM to execute the SCE-final block B at slot S
+      * remove B from `ordered_pending_css_final_blocks`
+      * set `last_active_slot = last_final_slot = S`
+    * otherwise, if there is a block in `ordered_pending_css_final_blocks` at a later period of the same thread as S:
+      * call the VM to execute an SCE-final miss at slot S
+      * set `last_active_slot = last_final_slot = S`
+    * otherwise it means that we have reached a non-SCE-final slot
+      * set `reached_non_sce_final_slot = true`
+  * if `reached_non_sce_final_slot == true` (from now on, slots are note SCE-final):
+    * if there is a block B at slot S in `blockclique_blocks UNION ordered_pending_css_final_blocks`:
+      * call the VM to execute the SCE-active block B at slot S
+    * otherwise:
+      * call the VM to execute an SCE-active miss at slot S
+    * set `last_active_slot = S`
+
 
