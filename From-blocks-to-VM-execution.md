@@ -59,10 +59,10 @@ When the SCE receives a Blockclique change notification from the CSS with parame
     * if there is a block B at slot S in `pending_css_final_blocks`:
       * call the VM to execute the SCE-final block B at slot S
       * remove B from `pending_css_final_blocks`
-      * set `last_active_slot = last_final_slot = S`
+      * set `last_final_slot = S`
     * otherwise, if there is a block in `pending_css_final_blocks` at a later period of the same thread as S:
       * call the VM to execute an SCE-final miss at slot S
-      * set `last_active_slot = last_final_slot = S`
+      * set `last_final_slot = S`
     * otherwise it means that we have reached a non-SCE-final slot
       * set `reached_non_sce_final_slot = true`
   * if `reached_non_sce_final_slot == true` (from now on, slots are not SCE-final):
@@ -70,6 +70,6 @@ When the SCE receives a Blockclique change notification from the CSS with parame
       * call the VM to execute the SCE-active block B at slot S
     * otherwise:
       * call the VM to execute an SCE-active miss at slot S
-    * set `last_active_slot = S`
+  * set `last_active_slot = S`
 
 
