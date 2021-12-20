@@ -34,7 +34,7 @@ The SCE-finality of a block implies its CSS-finality but the opposite may not al
 
 The Blockclique can change whenever a new block is added to the graph:
 * another maximal clique can become the new Blockclique if its fitness becomes higher than the current Blockclique's
-* an new active non-CSS-final block can be added to the Blockclique
+* a new active non-CSS-final block can be added to the Blockclique
 * blocks are removed from the Blockclique when they become CSS-final
 
 Every time the Blockclique changes, Consensus calls `ExecutionCommandSender::blockclique_changed(..)` with the list of blocks that became CSS-final, and the full list of blocks that belong to the updated Blockclique.
