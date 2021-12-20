@@ -30,5 +30,5 @@ Don't hesitate to ask questions in the
 
 -   [API](https://github.com/massalabs/massa/wiki/hacking/api)
 -   [Concurrency](https://github.com/massalabs/massa/wiki/hacking/concurrency)
--   [Smart contract VM block feed process](https://github.com/massalabs/massa/wiki/hacking/vm-block-feed)
+-   [Smart contract VM block feed process](hacking/vm-block-feed)
 
