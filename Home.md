@@ -28,7 +28,7 @@ Don't hesitate to ask questions in the
 
 ## Technical documentation
 
--   [API](https://github.com/massalabs/massa/wiki/hacking/api)
--   [Concurrency](https://github.com/massalabs/massa/wiki/hacking/concurrency)
--   [Smart contract VM block feed process](hacking/vm-block-feed)
+-   [API](https://github.com/massalabs/massa/wiki/api)
+-   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
+-   [Smart contract VM block feed process](vm-block-feed)
 
