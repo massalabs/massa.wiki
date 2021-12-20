@@ -3,11 +3,6 @@
 For project announcements, we mainly use
 [Telegram](https://t.me/massanetwork), and we also have a [Twitter](https://twitter.com/MassaLabs) account.
 
-## Documentation and resources
-
--   [API](https://github.com/massalabs/massa/wiki/api)
--   [Concurrency](https://github.com/massalabs/massa/wiki/concurrency)
-
 ## Tutorials to join the testnet
 
 -   [Installing a node](https://github.com/massalabs/massa/wiki/install)
@@ -30,3 +25,10 @@ protocol in the [FAQ](https://github.com/massalabs/massa/wiki/faq).
 
 Don't hesitate to ask questions in the
 [Discord](https://discord.com/invite/massa) testnet channel.
+
+## Technical documentation
+
+-   [API](https://github.com/massalabs/massa/wiki/hacking/api)
+-   [Concurrency](https://github.com/massalabs/massa/wiki/hacking/concurrency)
+-   [Smart contract VM block feed process](https://github.com/massalabs/massa/wiki/hacking/vm-block-feed)
+
