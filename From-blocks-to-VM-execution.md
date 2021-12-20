@@ -63,8 +63,8 @@ Note that this is sub-optimal as only invalidated slots should be reverted.
 * extend `pending_css_final_blocks` with `new_css_final_blocks`
 * iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot in `pending_css_final_blocks` (included)
   * if there is a block B at slot S in `pending_css_final_blocks`:
-    * call the VM to execute the SCE-final block B at slot S
     * remove B from `pending_css_final_blocks`
+    * call the VM to execute the SCE-final block B at slot S
     * set `last_active_slot = last_final_slot = S`
   * otherwise, if there is a block in `pending_css_final_blocks` at a later period of the same thread as S:
     * call the VM to execute an SCE-final miss at slot S
@@ -76,13 +76,15 @@ At this point, the VM has updated its final SCE ledger, and blocks that remain t
 
 ### 3 - process CSS-active blocks
 
-* iterate over every slot S starting from `last_active_slot.get_next_slot()` up to the latest slot in `blockclique_blocks UNION pending_css_final_blocks` (included)
-  * if there is a block B at slot S in `blockclique_blocks UNION pending_css_final_blocks`:
+* define `sce_active_blocks = blockclique_blocks UNION pending_css_final_blocks`
+* iterate over every slot S starting from `last_active_slot.get_next_slot()` up to the latest slot in `sce_active_blocks` (included)
+  * if there is a block B at slot S in `sce_active_blocks`:
     * call the VM to execute the SCE-active block B at slot S
+    * set `last_active_slot = S`
   * otherwise:
     * call the VM to execute an SCE-active miss at slot S
-  * set `last_active_slot = S`
-
+    * set `last_active_slot = S`
+  
 At this point, the SCE has executed all SCE-active blocks. It only needs to fill up the remaining slots until now with misses.
 
 ### 4 - fill the remaining slots with misses
