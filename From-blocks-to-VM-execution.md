@@ -51,12 +51,14 @@ The SCE (ExecutionWorker) carries:
 
 When the SCE receives a Blockclique change notification from the CSS with parameters `new_css_final_blocks` and `blockclique_blocks`:
 
-First, reset the SCE state back to its latest final state (note that this is sub-optimal as only invalidated slots should be reverted):
+### 1 - reset the SCE state back to its latest final state
+
+Note that this is sub-optimal as only invalidated slots should be reverted.
 
 * revert the VM to its latest SCE-final state by clearing its active slot history.
 * set `last_active_slot = last_final_slot`
 
-Then, process CSS-final blocks:
+### 2 - process CSS-final blocks
 
 * extend `pending_css_final_blocks` with `new_css_final_blocks`
 * iterate over every slot S starting from `last_final_slot.get_next_slot()` up to the latest slot in `pending_css_final_blocks` (included)
@@ -70,7 +72,9 @@ Then, process CSS-final blocks:
   * otherwise it means that we have reached a non-SCE-final slot:
     * break
 
-At this point, the VM has updated its final SCE ledger, and blocks that remain to be processed are in `blockclique_blocks UNION pending_css_final_blocks`:
+At this point, the VM has updated its final SCE ledger, and blocks that remain to be processed are in `blockclique_blocks UNION pending_css_final_blocks`.
+
+### 3 - process CSS-active blocks
 
 * iterate over every slot S starting from `last_active_slot.get_next_slot()` up to the latest slot in `blockclique_blocks UNION pending_css_final_blocks` (included)
   * if there is a block B at slot S in `blockclique_blocks UNION pending_css_final_blocks`:
@@ -79,7 +83,9 @@ At this point, the VM has updated its final SCE ledger, and blocks that remain t
     * call the VM to execute an SCE-active miss at slot S
   * set `last_active_slot = S`
 
-At this point, the SCE has executed all SCE-active blocks. It only needs to fill up the remaining slots until now with misses:
+At this point, the SCE has executed all SCE-active blocks. It only needs to fill up the remaining slots until now with misses.
+
+### 4 - fill the remaining slots with misses
 
 * iterate over every slot S starting from `last_active_slot.get_next_slot()` up to the latest slot at the current timestamp (included):
   * call the VM to execute an SCE-active miss at slot S
