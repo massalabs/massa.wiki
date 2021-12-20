@@ -32,12 +32,12 @@ example.
 ## Will Massa support smart contracts?
 
 We will try to support both the EVM for retro compatibility, and a
-specific smart contract engine that fully leverages the Massa protocol
-allows developing in more usual languages and introduces several
+specific smart contract engine that fully leverages the Massa protocol and
+allows to develop in more usual languages as well as introduces several
 innovations.
 
-We are currently finishing the specification of the smart contract
-engine.
+We are currently finishing the implementation of a first version of the smart contract
+engine which should be released soon.
 
 We are planning some exciting features, such as self-wakeup, a bit like
 what is introduced here: https://arxiv.org/pdf/2102.10784.pdf
