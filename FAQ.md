@@ -109,6 +109,8 @@ selected to do so. Most frequent reasons:
     staking_addresses in the client to verify that they match the
     addresses in your wallet_info that have active rolls) 100% of the
     time during which you had active_rolls \> 0
+-   Networks adapter on your hosting is not configured to full-duplex 
+    (happens on Contabo for example). Connect with hosting support and ask to switch you to full-duplex.
 
 Diagnostic process:
 
