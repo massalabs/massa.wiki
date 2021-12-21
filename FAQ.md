@@ -57,6 +57,14 @@ API, and 33035 for the new public API (API v2).
 -   Mac Os : ctrl + c for killing the process and
     cargo run --release > logs.txt 2>&1`
 
+## How secure are the private keys?
+
+Please note that the Testnet coins have NO VALUE. That being said, we are working on adding encryption on several levels before the Mainnet.
+
+The staking key file in the node folder and the wallet file in the client folder are currently not encrypted but it will come soon. Also, private API communication between the client and the node is not encrypted for now but it will be implemented before the Mainnet as well. 
+
+Note that nodes don't know or trust each other, and they never exchange sensitive information, therefore cryptography is not required at that level.
+
 # Balance and wallet
 
 ## How to migrate from one server to another without losing staked amounts and tokens?
