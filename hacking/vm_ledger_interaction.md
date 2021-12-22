@@ -123,6 +123,8 @@ After this process, the SCE final ledger now represents the SCE ledger state at 
 
 # ABIs for interacting with the SCE ledger from inside running bytecode
 
+TODO detail how each one works
+
 
 ```
 // gets the current execution context
