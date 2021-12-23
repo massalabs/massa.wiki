@@ -1,6 +1,6 @@
 # Massa JSON-RPC API
 
-This crate exposes Rust methods (through the [`Endpoints` trait) as
+This crate exposes Rust methods (through the `Endpoints` trait) as
 JSON-RPC API endpoints (thanks to the [ParityJSON-RPC](https://github.com/paritytech/jsonrpc) crate).
 
 **E.g.** this curl command will call endpoint `stop_node` (and stop the
