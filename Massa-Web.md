@@ -8,7 +8,7 @@ However, most DeFi web3 apps such as https://app.uniswap.org/ are typically used
 The goal here is to allow addresses on Massa to store not only a balance, bytecode and a datastore, but also named files.
 Those files must remain small, or storing them will cost a lot to their owner.
 Any address, through bytecode execution, can initialize, read and write the "files" part just like it would with the datastore.
-The reason why we don't reuse the datastore for this, outside of the risk of key collisions, is for easier auditing: if the code is never writes into its own bytecode nor its filestore after deployment, it is safe to assume that the stored website can't change anymore. 
+The reason why we don't reuse the datastore for this, outside of the risk of key collisions, is for easier auditing: if the code never writes into its own bytecode nor its filestore after deployment, it is safe to assume that the stored website can't change anymore. 
 That's it from the point of view of the node.
 
 The Massa borwser plugin will function like Metamask (wallet, interaction with the blockchain) but also provide 2 extra functions:
