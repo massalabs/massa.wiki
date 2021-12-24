@@ -11,7 +11,7 @@ Any address, through bytecode execution, can initialize, read and write the "fil
 The reason why we don't reuse the datastore for this, outside of the risk of key collisions, is for easier auditing: if the code never writes into its own bytecode nor its filestore after deployment, it is safe to assume that the stored website can't change anymore. 
 That's it from the point of view of the node.
 
-The Massa borwser plugin will function like Metamask (wallet, interaction with the blockchain) but also provide 2 extra functions:
+The Massa browser plugin will function like Metamask (wallet, interaction with the blockchain) but also provide 2 extra functions:
 * when an URL of the form `xxxxxxxxxxxx.massa` is typed in the address bar, the plugin will check if `xxxxxxxxxxxx` is an address
 * if it's an address, the plugin will try to load the `website.zip` file from the filestore of that address, unzip it, and display its index.html (or whatever other page is requested).
 * if it's not and address but something like a domain name, the plugin will interrogate a "Massa Name Service" smart contract through a readonly call to try to match the domain name to an address. This is inspired by how the Ethereum Name Service works. Then it will load the address's website as defined above.
