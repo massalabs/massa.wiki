@@ -256,4 +256,4 @@ To do this, edit (or create if absent) the file `massa-node/config/config.toml` 
 [bootstrap]
     bind = "0.0.0.0:31245"
 ```
-then restart your node. From there on, only IPV4 incoming connections will be supported.
+then restart your node.
