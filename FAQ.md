@@ -241,3 +241,19 @@ especially with Raspbian. Try installing Debian.
 
 Please note, running a Massa node on a Raspberry Pi is ambitious and will probably not work that well. We don't 
 expect raspberry to be enough powerful to run on the mainnet.
+
+
+
+## Disable IPV6 support
+
+If your OS, virtual machine or provider does not support IPV6, try disabling IPV6 support on your Massa node.
+
+To do this, edit (or create if absent) the file `massa-node/config/config.toml` with the following contents:
+```toml
+[network]
+    bind = "0.0.0.0:31244"
+
+[bootstrap]
+    bind = "0.0.0.0:31245"
+```
+then restart your node. From there on, only IPV4 incoming connections will be supported.
