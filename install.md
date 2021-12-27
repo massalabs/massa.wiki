@@ -1,11 +1,11 @@
 # Installing a node
 
-Right now 4 cores and 8 GB of RAM should be enough to run a node, but it might increase in the future. More info in the [FAQ](faq.md).
+Right now 4 cores and 8 GB of RAM should be enough to run a node, but it might increase in the future. More info in the [FAQ](faq).
 
 ## From binaries
 
 If you just wish to run a Massa node without compiling it yourself, you
-can simply get the latest binary (download below and go the the next step: [Running a node](run.md))
+can simply get the latest binary (download below and go the the next step: [Running a node](run))
 
 -   [Windows
     executable](https://github.com/massalabs/massa/releases/latest/download/release_windows.zip)
