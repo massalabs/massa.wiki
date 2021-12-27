@@ -12,6 +12,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 - [Russian language article and tutorial to launch a node using a VPS](https://teletype.in/@letskynode/Massa)
 - [Spanish tutorial to launch a node](https://medium.com/@massaesp/gu%C3%ADa-automatica-de-como-crear-un-nodo-para-linux-c657a976ea36)
+- [Spanish presentation and tutorial to launch a node](https://kimiko-cumulo.medium.com/lanza-tu-nodo-en-la-testnet-de-massa-78e9e025bc05)
 - [French article and tutorial to launch a node using a VPS](https://www.muchco.in/academy/tutoriel-creation-noeud-massa)
 - [French tutorial to launch a node using a VPS](https://medium.com/@bouqsi/lancer-un-node-chez-massa-labs-8da7e01738c)
 - [French security best practices article](https://medium.com/@bouqsi/security-best-practices-si-vous-lancez-un-node-validateur-99f44b520f84)
