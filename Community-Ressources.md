@@ -1,4 +1,4 @@
-# Unofficial tutorials and resources from the community
+# Tutorials and resources from the community
 
 The Massa community is growing and we want to thank everyone who is participating in the project. Some members created useful tutorials and resources and deserve to be credited for it. In this document, we are gathering links of the latest creations.
 
@@ -6,7 +6,8 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 ## Articles about Massa
 
-- [Presentation of massa](https://medium.com/@unlimitedmolotnorilsk/massa-decentralization-is-unavoidable-6f903f7500da)
+- [English presentation of Massa](https://medium.com/@unlimitedmolotnorilsk/massa-decentralization-is-unavoidable-6f903f7500da)
+- [Spanish presentation of Massa technology](https://kimiko-cumulo.medium.com/introducci%C3%B3n-a-la-blockchain-massa-7e5fab213462)
 
 ## Setting up a node
 
