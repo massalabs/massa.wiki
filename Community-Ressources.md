@@ -6,8 +6,8 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 ## Articles about Massa
 
-- [English presentation of Massa](https://medium.com/@unlimitedmolotnorilsk/massa-decentralization-is-unavoidable-6f903f7500da)
-- [Spanish presentation of Massa technology](https://kimiko-cumulo.medium.com/introducci%C3%B3n-a-la-blockchain-massa-7e5fab213462)
+- [English - presentation of Massa](https://medium.com/@unlimitedmolotnorilsk/massa-decentralization-is-unavoidable-6f903f7500da)
+- [Spanish - presentation of Massa technology](https://kimiko-cumulo.medium.com/introducci%C3%B3n-a-la-blockchain-massa-7e5fab213462)
 
 ## Setting up a node
 
