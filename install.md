@@ -10,7 +10,8 @@ can simply get the latest binary (download below and go the the next step: [Runn
 -   [Windows
     executable](https://github.com/massalabs/massa/releases/latest/download/release_windows.zip)
 -   [Linux
-    binary](https://github.com/massalabs/massa/releases/latest/download/release_linux.zip)
+    binary](https://github.com/massalabs/massa/releases/latest/download/release_linux.zip) - only work with libc2.28
+ at least (for example Ubuntu 20.04 and higher)
 -   [MacOS
     binary](https://github.com/massalabs/massa/releases/latest/download/release_macos.zip)
 
