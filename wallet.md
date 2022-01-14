@@ -38,7 +38,7 @@ Now you can either generate a new private key (and associated public key/address
 wallet_generate_private_key
 ```
 
-**or**, add manually an existing private key if you already have one from a previous wallet:
+<u>**Or, if you already have one from a previous wallet**</u>, you can add manually an existing private key:
 
 ```plain
 wallet_add_private_keys <your_private_key>
