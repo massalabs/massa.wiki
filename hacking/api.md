@@ -26,7 +26,7 @@ slot, timestamp), clique count, connected nodes count.
 
 ```javascript
  {
-  "algo_config": {
+  "config": {
     "block_reward": String, // represent an Amount in coins
     "delta_f0": Number, // Used to compute finality threshold
     "end_timestamp": null or Number, // millis since 1970-01-01 (only in tesnets)
