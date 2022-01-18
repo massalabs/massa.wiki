@@ -20,6 +20,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [English - Tutorial and resources to run Massa node & client on Docker](https://github.com/f-lopes/massa-docker)
 - [English - Tutorial to launch a node using a VPS (outdated)](https://mycryptobit99.medium.com/massa-node-setup-guide-e238c45275ac)
 - [Script which sets up a node](https://github.com/WeVouT/massa)
+- [How to migrate Massa node to Docker container](https://github.com/ParanormalBrothers/Massa-Node-Docker)
 
 ## Tracking the activity of a node
 
