@@ -26,7 +26,7 @@ How to launch a dummy network with custom settings and initial coins & rolls rep
 ]
 ```
 * Then do `cargo run --features test` in massa-node folder
-* Then enter:
+* --------
 ```
 pub static ref GENESIS_TIMESTAMP: MassaTime = if cfg!(feature = "test") { 
      MassaTime::now().unwrap().saturating_add(MassaTime::from(1000 * 60 * 3)) 
