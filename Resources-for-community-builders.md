@@ -26,6 +26,6 @@ How to launch a dummy network with custom settings and initial coins & rolls rep
 ]
 ```
 * Then do `cargo run --features test` in massa-node folder
-* --------
-```
+
+
 Note: If the build and start up time takes more than 3 minutes, you should `cargo build --release --features test` and then `cargo run --features test`, otherwise you would bootstrap.
