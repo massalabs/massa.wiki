@@ -28,16 +28,4 @@ How to launch a dummy network with custom settings and initial coins & rolls rep
 * Then do `cargo run --features test` in massa-node folder
 * --------
 ```
-pub static ref GENESIS_TIMESTAMP: MassaTime = if cfg!(feature = "test") { 
-     MassaTime::now().unwrap().saturating_add(MassaTime::from(1000 * 60 * 3)) 
- } else { 
-     1641754800000.into() 
- }; 
-  
- /// TESTNET: time when the blockclique is ended. 
- pub static ref END_TIMESTAMP: Option<MassaTime> = if cfg!(feature = "test") {None} else {Some(1643644800000.into())}; 
-```
-
-
-
 Note: If the build and start up time takes more than 3 minutes, you should `cargo build --release --features test` and then `cargo run --features test`, otherwise you would bootstrap.
