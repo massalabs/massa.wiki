@@ -31,5 +31,5 @@ Don't hesitate to ask questions in the
 -   [API](api)
 -   [Concurrency](concurrency)
 -   [Smart contract VM block feed process](vm-block-feed)
--   [Resources for community builders](Resources for community builders)
+-   [Resources for community builders](Resources-for-community-builders)
 
