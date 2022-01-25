@@ -1,6 +1,4 @@
-# Resources for community builders
-
-## Dummy network generation
+# Dummy network generation
 
 How to launch a dummy network with custom settings and initial coins & rolls repartition
 
