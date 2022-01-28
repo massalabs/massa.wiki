@@ -16,11 +16,13 @@ The Massa community is growing and we want to thank everyone who is participatin
 - [English - Tutorial and resources to run Massa node & client on Docker](https://github.com/f-lopes/massa-docker)
 - [English - Tutorial to launch a node using a VPS (outdated)](https://mycryptobit99.medium.com/massa-node-setup-guide-e238c45275ac)
 - [English - How to migrate Massa node to Docker container](https://github.com/ParanormalBrothers/Massa-Node-Docker)
-- [Script which sets up a node](https://github.com/WeVouT/massa)   
-   
+- [Script which sets up a node](https://github.com/WeVouT/massa)
+----
 - [Russian - Article and tutorial to launch a node using a VPS](https://teletype.in/@letskynode/Massa)
+----
 - [Spanish - Tutorial to launch a node](https://medium.com/@massaesp/gu%C3%ADa-automatica-de-como-crear-un-nodo-para-linux-c657a976ea36)
 - [Spanish - Presentation and tutorial to launch a node](https://kimiko-cumulo.medium.com/lanza-tu-nodo-en-la-testnet-de-massa-78e9e025bc05)
+----
 - [French - Article and tutorial to launch a node using a VPS](https://www.muchco.in/academy/tutoriel-creation-noeud-massa)
 - [French - Tutorial to launch a node using a VPS](https://medium.com/@bouqsi/lancer-un-node-chez-massa-labs-8da7e01738c)
 - [French - Security best practices article](https://medium.com/@bouqsi/security-best-practices-si-vous-lancez-un-node-validateur-99f44b520f84)
