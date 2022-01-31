@@ -356,6 +356,13 @@ Get addresses.
             final_rolls: Number,
         },
         thread: Number,
+        sce_ledger_info : {
+            balance: String // reprensents an amount
+            module: null OR [Number] // stored bytecode
+            datastore: [
+                xxxxxxxxxxxxxxxxxxxxxx: [Number] // bytes
+            ]
+        }
     },
 ];
 ```
