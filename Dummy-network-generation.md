@@ -23,4 +23,4 @@ How to launch a dummy network with custom settings and initial coins & rolls rep
   "PRI"
 ]
 ```
-* Then do `cargo run --features test` in massa-node folder
+* Then do `cargo run --features sandbox` in massa-node folder
