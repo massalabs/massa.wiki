@@ -1,12 +1,19 @@
 # Update
 
-If you use the binaries, simply download the latest binaries. Otherwise:
+If you use the binaries, simply download the latest binaries, and make sure you use the latest nightly version of rust.
+
+Set the latest nightly as default:
+```bash
+rustup default nightly
+```
 
 Update Rust:
-
 ```bash
 rustup update
 ```
+
+
+Otherwise:
 
 Make sure you you have the right git repository (especially since the change from GitLab to GitHub):
 
