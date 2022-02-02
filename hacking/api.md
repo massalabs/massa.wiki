@@ -359,9 +359,9 @@ Get addresses.
         sce_ledger_info : {
             balance: String // reprensents an amount
             module: null OR [Number] // stored bytecode
-            datastore: [
+            datastore: {
                 xxxxxxxxxxxxxxxxxxxxxx: [Number] // bytes
-            ]
+            }
         }
     },
 ];
