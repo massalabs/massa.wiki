@@ -25,7 +25,7 @@ The SCE Ledger can become large (up to 1TB). For now, it is in RAM but this need
 
 The SCE Ledger is represented by the `SCELedger` structure which acts as a hashmap associating an `Address` to a `SCELedgerEntry`.
 
-The `SCELedgerEntry` structure represents an entry in the ledger andhas the following properties:
+The `SCELedgerEntry` structure represents an entry in the ledger and has the following properties:
 * `balance`: the SCE balance of the address
 * `opt_module`: an optional executable module
 * `data: HHashMap<Hash, Vec<u8>>`: a generic datastore associating a hash to bytes
