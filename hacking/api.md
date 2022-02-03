@@ -402,7 +402,7 @@ pool.
           "roll_count": Number
         }
         OR
-        ExecuteSC {
+        "ExecuteSC" {
           "data": [Number], // vec of bytes to execute
           "max_gas": Number, // maximum amount of gas that the execution of the contract is allowed to cost.
           "coins": String, // represent an Amount in coins that are spent by consensus and are available in the execution context of the contract.
