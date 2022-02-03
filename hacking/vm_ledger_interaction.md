@@ -61,7 +61,7 @@ The VM contains a `step_history` property which is a list of `StepHistoryItem` a
 * `opt_block_id`: an optional block ID if a block is present at that slot, or None if there is a miss
 * `ledger_changes`: a `SCELedgerChanges` object listing the SCE ledger changes caused by that step
 
-The state of an entry of the SCE ledger at the output of a given active execution step can be retrieved by taking the corresponding entry in the final SCE ledger (available in the execution context, see below) and applying ledger changes from the `step_history` one after the other until to the desired active step (included).
+The state of an entry of the SCE ledger at the output of a given active execution step can be retrieved by taking the corresponding entry in the final SCE ledger (available in the execution context, see below) and applying ledger changes from the `step_history` one after the other until the desired active step (included).
 
 ### Execution interface
 
