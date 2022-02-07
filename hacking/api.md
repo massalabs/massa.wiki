@@ -88,9 +88,9 @@ Get cliques.
 ```javascript
 [
     {
-        block_ids: [String],
-        fitness: Number,
-        is_blockclique: Boolean,
+        "block_ids": [String],
+        "fitness": Number,
+        "is_blockclique": Boolean,
     },
 ];
 ```
@@ -294,15 +294,15 @@ Get the block graph within the specified time interval.
 ```javascript
 [
     {
-        creator: String, // public key
-        id: String, // Block Id
-        is_final: Boolean,
-        is_in_blockclique: Boolean,
-        is_stale: Boolean,
-        parents: [String], // as many block Ids as there are threads
-        slot: {
-            period: Number,
-            thread: Number,
+        "creator": String, // public key
+        "id": String, // Block Id
+        "is_final": Boolean,
+        "is_in_blockclique": Boolean,
+        "is_stale": Boolean,
+        "parents": [String], // as many block Ids as there are threads
+        "slot": {
+            "period": Number,
+            "thread": Number,
         },
     },
 ];
@@ -325,49 +325,49 @@ Get addresses.
 ```javascript
 [
     {
-        address: String,
-        balance: {
-            candidate_balance: String, // represent an Amount in coins
-            final_balance: String, // represent an Amount in coins
-            locked_balance: String, // represent an Amount in coins
+        "address": String,
+        "balance": {
+            "candidate_balance": String, // represent an Amount in coins
+            "final_balance": String, // represent an Amount in coins
+            "locked_balance": String, // represent an Amount in coins
         },
-        block_draws: [
+        "block_draws": [
             {
-                period: Number,
-                thread: Number,
+                "period": Number,
+                "thread": Number,
             },
         ],
-        blocks_created: [String], // Block ids
-        endorsement_draws: [
+        "blocks_created": [String], // Block ids
+        "endorsement_draws": [
             {
-                slot: {
-                    period: Number,
-                    thread: Number,
+                "slot": {
+                    "period": Number,
+                    "thread": Number,
                 },
-                index: Number,
+                "index": Number,
             },
         ],
-        involved_in_endorsements: [String], // Endorsement Id
-        involved_in_operations: [String], // Operation id
-        production_stats: [
+        "involved_in_endorsements": [String], // Endorsement Id
+        "involved_in_operations": [String], // Operation id
+        "production_stats": [
             // as many items as cached cycles
             {
-                cycle: Number,
-                is_final: Boolean,
-                nok_count: Number,
-                ok_count: Number,
+                "cycle": Number,
+                "is_final": Boolean,
+                "nok_count": Number,
+                "ok_count": Number,
             },
         ],
-        rolls: {
-            active_rolls: Number,
-            candidate_rolls: Number,
-            final_rolls: Number,
+        "rolls": {
+            "active_rolls": Number,
+            "candidate_rolls": Number,
+            "final_rolls": Number,
         },
-        thread: Number,
-        sce_ledger_info : {
-            balance: String // reprensents an amount
-            module: null OR [Number] // stored bytecode
-            datastore: {
+        "thread": Number,
+        "sce_ledger_info": {
+            "balance": String // reprensents an amount
+            "module": null OR [Number] // stored bytecode
+            "datastore": {
                 xxxxxxxxxxxxxxxxxxxxxx: [Number] // bytes
             }
         }
