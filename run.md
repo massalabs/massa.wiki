@@ -8,7 +8,7 @@ Open the `massa-client` folder and run the `massa-client` excutable
 
 ## From source code
 
-Note: It's optional but possible to use the hash-prefix feature as detailed [here](https://github.com/massalabs/massa/wiki/FAQ#how-to-use-the-hash-prefix-feature)
+Note: You can use the hash-prefix feature as detailed [here](https://github.com/massalabs/massa/wiki/FAQ#how-to-use-the-hash-prefix-feature) (optional)
 
 ### On Ubuntu / MacOS
 
