@@ -67,6 +67,27 @@ Note that nodes don't know or trust each other, and they never exchange sensitiv
 A handshake is performed at the connection with another peer. We sign random bytes that the peer sent us with our private key, and same on the other side. And data that is sent after that is signed by its creator, not the node that is sending it to us.  
 During the bootstrap, the handshake is asymmetric. We know the public key of the bootstrap node and we expect signed messages from it, but we do not communicate our public key, nor we sign the only message we send (just random bytes).
 
+## How to use the hash-prefix feature?
+
+This feature is meant to make the different keys and addresses easier to manipulate and avoid confusion. Adding `--features hash-prefix` after a `cargo run` will enable it.
+For example, if you launch the client using `cargo run --features hash-prefix --release`, the `wallet_info` command will show:
+```
+Private key: PRI-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Public key: PUB-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Address: ADR-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+The prefixes are defined as follow:  
+ADR - Address  
+PRI - Private key  
+PUB - Public Key  
+SIG - Signature  
+END - Endorsement Id  
+OPE - Operation Id  
+BLO - Block id  
+SCE - SC output event id  
+NOD - Node id  
+
 # Balance and wallet
 
 ## How to migrate from one server to another without losing staked amounts and tokens?
