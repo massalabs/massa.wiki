@@ -36,8 +36,8 @@ specific smart contract engine that fully leverages the Massa protocol and
 allows to develop in more usual languages as well as introduces several
 innovations.
 
-We are currently finishing the implementation of a first version of the smart contract
-engine which should be released soon.
+We are currently working on a first version of the smart contract
+engine released at the beginning of 2022.
 
 We are planning some exciting features, such as self-wakeup, a bit like
 what is introduced here: https://arxiv.org/pdf/2102.10784.pdf
@@ -69,7 +69,7 @@ During the bootstrap, the handshake is asymmetric. We know the public key of the
 
 ## How to use the hash-prefix feature?
 
-This feature is meant to make the different keys and addresses easier to manipulate and avoid confusion.  
+This feature is meant to avoid confusion between the different keys and addresses.  
  Adding `--features hash-prefix` after a `cargo run` will enable it.
 For example, if you launch the client using `cargo run --features hash-prefix --release`, the `wallet_info` command will show:
 ```
