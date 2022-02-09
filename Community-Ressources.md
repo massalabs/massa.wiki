@@ -44,3 +44,4 @@ The Massa community is growing and we want to thank everyone who is participatin
 ## Miscellaneous
 
 - [Telegram Bot answering FAQs](https://t.me/paramassa_bot)
+- [A website with news, articles and tutorials about Massa](https://massadopted.com)
