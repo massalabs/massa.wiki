@@ -8,6 +8,8 @@ Open the `massa-client` folder and run the `massa-client` excutable
 
 ## From source code
 
+Note: It's optional but possible to use the hash-prefix feature as detailed [here](https://github.com/massalabs/massa/wiki/FAQ#how-to-use-the-hash-prefix-feature)
+
 ### On Ubuntu / MacOS
 
 #### Start the node
@@ -47,7 +49,7 @@ cargo run --release
 ```
 
 Please wait until the directories are built before moving to the next step.  
-Note: It's possible to use the hash-prefix feature as detailed [here](https://github.com/massalabs/massa/wiki/FAQ#how-to-use-the-hash-prefix-feature)
+
 
 ### On Windows
 
