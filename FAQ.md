@@ -69,7 +69,8 @@ During the bootstrap, the handshake is asymmetric. We know the public key of the
 
 ## How to use the hash-prefix feature?
 
-This feature is meant to make the different keys and addresses easier to manipulate and avoid confusion. Adding `--features hash-prefix` after a `cargo run` will enable it.
+This feature is meant to make the different keys and addresses easier to manipulate and avoid confusion.  
+ Adding `--features hash-prefix` after a `cargo run` will enable it.
 For example, if you launch the client using `cargo run --features hash-prefix --release`, the `wallet_info` command will show:
 ```
 Private key: PRI-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
