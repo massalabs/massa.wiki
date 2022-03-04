@@ -44,10 +44,14 @@ key and wallet!
 
 ## Scoring Formula
 
-The score of a node for a given episode is the following:
+The score of a node for a given episode was the following until episode 7:
 
     Score = 50 * (active_cycles / nb_cycles) * (produced_blocks / selected_slots) + 50 * (routable_cycles / nb_cycles) + 20 * total_maxim_factor / nb_cycles
 
+
+From episode 8, the scoring formula is now:
+
+    Score = 50 * (produced_blocks / selected_slots) * (active_cycles + routable_cycles + total_maxim_factor) / nb_cycles
 -   50 points of the score are based on staking:
     -   (`active_cycles` / `nb_cycles` ) \* (`produced_blocks` /
         `selected_slots`)
@@ -69,7 +73,7 @@ The score of a node for a given episode is the following:
             resulted in a successful connection.
         -   Maximum score is achieved if the node can always be reached
             by other nodes.
--   20 points of the score incentivize node diversity: the network is
+-   50 points of the score incentivize node diversity: the network is
     more decentralized if nodes are spread across countries and
     providers than if they are all hosted at the same location/provider.
     -   `total_maxim_factor` / `nb_cycles`
@@ -96,9 +100,9 @@ instructions.
 
 ## From scores to rewards
 
-The launch of mainnet is planned for mid-2022.
+The launch of mainnet is planned for 2022.
 
-By this time, people will be able to claim their rewards through a KYC
+By mainnet launch, people will be able to claim their rewards through a KYC
 process (most likely including video/liveness) to ensure that the same
 people don't do multiple claims, and comply with KYC/AML laws.
 
