@@ -17,6 +17,14 @@ How to launch a dummy network with custom settings and initial coins & rolls rep
     }
 }
 ```
+* replace `massa-node/base_config/initial_sce_ledger.json` content with
+```
+{
+    "ADR": {
+        "balance": "250000000"
+    }
+}
+```
 * add or replace `massa-node/config/staking_keys.json`
 ```
 [
