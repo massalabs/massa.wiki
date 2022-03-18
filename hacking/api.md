@@ -364,9 +364,16 @@ Get addresses.
             "final_rolls": Number,
         },
         "thread": Number,
-        "sce_ledger_info": {
+        "final_sce_ledger_info": {
             "balance": String // reprensents an amount
-            "module": null OR [Number] // stored bytecode
+            "module":  [Number] // stored bytecode
+            "datastore": {
+                xxxxxxxxxxxxxxxxxxxxxx: [Number] // bytes
+            }
+        },
+        "candidate_sce_ledger_info": {
+            "balance": String // reprensents an amount
+            "module":  [Number] // stored bytecode
             "datastore": {
                 xxxxxxxxxxxxxxxxxxxxxx: [Number] // bytes
             }
