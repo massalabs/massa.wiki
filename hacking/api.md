@@ -432,16 +432,18 @@ pool.
 
 Returns  events optionally filtered by: start slot, end slot, emitter address, original caller address, operation id
 
+It will take the interval `start slot..=end slot`
+
 -   Parameters:
 ```javascript
 {
     "start": null OR {
-            "period": Number,
-            "thread": Number
+            "period": Number, // will use by default Slot(0,0)
+            "thread": Number // will use by default Slot(0,0)
         },
     "end": null OR {
-            "period": Number,
-            "thread": Number
+            "period": Number, // will use by default Slot(0,0)
+            "thread": Number // will use by default Slot(0,0)
         },
     "emitter_address": null OR String, // Address
     "original_caller_address": null OR String, // Address
