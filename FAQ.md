@@ -286,7 +286,7 @@ then restart your node.
 ## Using the screen command to run the node and client
 
 Once your node is running, you should let it run. If you're using a VPS for example, 
-you should use the screen command as it will let you open
+you can use the screen command as it will let you open
 the client without stopping the node. This command allows you to run a 
 process in a different window and let it run in background. 
 (You don't have to look at it at all time basically)  
@@ -294,14 +294,14 @@ You can also open two distinct ssh sessions, one for the node, one for the clien
 But screen is better for the node, as it won't stop when the ssh session timeouts.  
 
 
-Using screen:  
+**Using screen:  **
 
-Install screen 
+Install screen:  
 `sudo apt install screen`  
 
-Go to the massa node directory 
-`cd $HOME`
-`cd massa/massa-node/`
+Go to the massa node directory  
+`cd $HOME`  
+`cd massa/massa-node/`  
 Create screen session named "massa-node"
 `screen -S massa-node`
 Start the node 
