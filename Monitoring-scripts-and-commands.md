@@ -23,9 +23,9 @@ See the last 1000 lines:
 
 Displays the transmit/receive data in a table:  
 `sudo apt install vnstat`  
-`vnstat`    //for monthly usage + daily usage (today + yesterday) 
-`vnstat -d`    //for daily usage (1 month period)
-`vnstat -h`     //for hourly usage (today + yesterday)
+`vnstat`    //for monthly usage + daily usage (today + yesterday)  
+`vnstat -d`    //for daily usage (1 month period)  
+`vnstat -h`     //for hourly usage (today + yesterday)  
 
 Displays the transmit/receive data in a png file:  
 `sudo apt install vnstati`  
