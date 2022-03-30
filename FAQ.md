@@ -288,10 +288,10 @@ then restart your node.
 Once your node is running, you should let it run. If you're using a VPS on Ubuntu for example, 
 you can use the screen command as it will let you open
 the client without stopping the node. This command allows you to run a 
-process in a different window and let it run in background. 
-(You don't have to look at it at all time basically)  
-You can also open two distinct ssh sessions, one for the node, one for the client. 
-But screen is better for the node, as it won't stop when the ssh session timeouts.
+process in a different window and let it run in background 
+(You don't have to look at it at all time basically).  
+You could also open two distinct ssh sessions, one for the node, one for the client, 
+but screen is better for the node, as it won't stop when the ssh session timeouts.
 **Using screen:**  
 
 Install screen:  
@@ -319,9 +319,9 @@ Ctrl+A then D
 -   Detache from "massa-client" screen session:  
 Ctrl+A then D  
 
-To connect back to the masa-node screen type:  
+To connect back to the masa-node screen:  
 `screen -x massa-node`  
-To connect back to the masa-client screen type:  
+To connect back to the masa-client screen:  
 `screen -x massa-client`  
 
 See list of opened sessions:  
