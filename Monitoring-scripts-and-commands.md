@@ -47,7 +47,7 @@ In addition to the external [links](https://github.com/massalabs/massa/wiki/Comm
 
 # Python script
 
-soon (tm)
+soon™
 
 
 
