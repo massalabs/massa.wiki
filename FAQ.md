@@ -285,7 +285,7 @@ then restart your node.
 
 ## Using the screen command to run the node and client
 
-Once your node is running, you should let it run. If you're using a VPS for example, 
+Once your node is running, you should let it run. If you're using a VPS on Ubuntu for example, 
 you can use the screen command as it will let you open
 the client without stopping the node. This command allows you to run a 
 process in a different window and let it run in background. 
@@ -297,24 +297,26 @@ But screen is better for the node, as it won't stop when the ssh session timeout
 Install screen:  
 `sudo apt install screen`  
 
-Go to the massa node directory:  
+**Start the Node**
+-   Go to the massa node directory:  
 `cd $HOME`  
 `cd massa/massa-node/`  
-Create screen session named "massa-node":  
+-   Create screen session named "massa-node":  
 `screen -S massa-node`  
-Start the node  
+-   Run the node:  
 `RUST_BACKTRACE=full cargo run --release |& tee logs.txt`  
-Detache from "massa-node" screen session:  
+-   Detache from "massa-node" screen session:  
 Ctrl+A then D  
 
-Go to the massa client directory:  
+**Start the Client**
+-   Go to the massa client directory:  
 `cd $HOME`  
 `cd massa/massa-client/`  
-Create screen session named "massa-client":  
+-   Create screen session named "massa-client":  
 `screen -S massa-client`  
-Start the client:  
+-   Run the client:  
 `cargo run –release`  
-Detache from "massa-client" screen session:  
+-   Detache from "massa-client" screen session:  
 Ctrl+A then D  
 
 To connect back to the masa-node screen type:  
