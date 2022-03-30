@@ -294,7 +294,7 @@ You can also open two distinct ssh sessions, one for the node, one for the clien
 But screen is better for the node, as it won't stop when the ssh session timeouts.  
 
 
-**Using screen:  **
+**Using screen:**  
 
 Install screen:  
 `sudo apt install screen`  
@@ -305,7 +305,7 @@ Go to the massa node directory:
 Create screen session named "massa-node":  
 `screen -S massa-node` 
 Start the node  
-`RUST_BACKTRACE=full cargo run --release |& tee logs.txt`
+`RUST_BACKTRACE=full cargo run --release |& tee logs.txt`  
 Detache from "massa-node" screen session:  
 Ctrl+A then D  
 
@@ -318,11 +318,12 @@ Start the client:
 `cargo run –release`  
 
 To connect back to the masa-node screen type:  
-`screen -x massa-node`
+`screen -x massa-node`  
 To connect back to the masa-client screen type:  
 `screen -x massa-client`  
 
 See list of opened sessions:  
 `screen -r`  
+
 Close a session:  
 `screen -X -S [session # you want to kill] quit`
