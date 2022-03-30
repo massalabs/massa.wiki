@@ -134,8 +134,8 @@ selected to do so. Most frequent reasons:
     addresses in your wallet_info that have active rolls) 100% of the
     time during which you had active_rolls \> 0
 -   Some hosting providers have Half-duplex connection setting.
-    Contact hosting support and ask to switch you to full-duplex. If you're using ubuntu server,
-try to run the command `ethtool eth0` to see if you're on full-duplex.
+    Contact hosting support and ask to switch you to full-duplex. If you're using Ubuntu server,
+try to run the command `ethtool eth0` to see if you're in full-duplex.
 
 Diagnostic process:
 
