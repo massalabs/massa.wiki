@@ -35,6 +35,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 ## Tracking the activity of a node
 
+- [Monitoring scripts and commands](https://github.com/massalabs/massa/wiki/Monitoring-scripts-and-commands)
 - [Telegram Bot to track node activity](https://t.me/massacheck_bot)
 - [Telegram Bot to track node activity and network statistics](https://t.me/hekumatiarubot)
 - [Website to monitor your node](https://paranormal-brothers.com/massa/)
