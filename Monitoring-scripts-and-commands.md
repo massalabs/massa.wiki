@@ -1,4 +1,4 @@
-In addition to the external [links](https://github.com/massalabs/massa/wiki/Community-Ressources#tracking-the-activity-of-a-node) available on the wiki in order to track the activity of a node, here are some scripts that can be use to log cpu/RAM/network activities. These can be useful to monitor the node and/or help identify the issues that might occur. Note, the commands below are meant for Ubuntu server. The install commands only need to be run once.
+In addition to the external [links](https://github.com/massalabs/massa/wiki/Community-Ressources#tracking-the-activity-of-a-node) available on the wiki in order to track the activity of a node, here are some scripts that can be use to log CPU/RAM/network activities. These can be useful to monitor the node and/or help identify the issues that might occur. Note, the commands below are meant for Ubuntu server. The install commands only need to be run once.
 
 # Useful commands
 
