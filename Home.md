@@ -28,6 +28,7 @@ Don't hesitate to ask questions in the
 
 ## Technical documentation
 
+-   [Glossary](Glossary-and-key-concepts)
 -   [API](api)
 -   [Concurrency](concurrency)
 -   [Smart contract VM block feed process](vm-block-feed)
