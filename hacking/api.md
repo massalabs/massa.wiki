@@ -146,11 +146,21 @@ Returns operations information associated to a given list of operations' IDs.
             "roll_count": Number
           }
           OR
-          "ExecuteSC" {
-              "data": [Number], // vec of bytes to execute
-              "max_gas": Number, // maximum amount of gas that the execution of the contract is allowed to cost.
-              "coins": String, // represent an Amount in coins that are spent by consensus and are available in the execution context of the contract.
-              "gas_price": String, // represent an Amount in coins, price per unit of gas that the caller is willing to pay for the execution.
+          "ExecuteSC": {
+            "data": [Number], // vec of bytes to execute
+            "max_gas": Number, // maximum amount of gas that the execution of the contract is allowed to cost.
+            "coins": String, // represent an Amount in coins that are spent by consensus and are available in the execution context of the contract.
+            "gas_price": String, // represent an Amount in coins, price per unit of gas that the caller is willing to pay for the execution.
+          }
+          OR
+          "CallSC": {
+            "target_addr": String, // Address
+            "target_func": String, // Function name
+            "param": String, // Parameter to pass to the function
+            "max_gas": Number,
+            "sequential_coins": Number, // Amount
+            "parallel_coins": Number, // Amount
+            "gas_price": Number, // Amount
           }
         },
         "sender_public_key": String
