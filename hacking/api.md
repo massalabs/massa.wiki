@@ -425,6 +425,16 @@ pool.
           "coins": String, // represent an Amount in coins that are spent by consensus and are available in the execution context of the contract.
           "gas_price": String, // represent an Amount in coins, price per unit of gas that the caller is willing to pay for the execution.
         }
+        OR
+        "CallSC": {
+          "target_addr": String, // Address
+          "target_func": String, // Function name
+          "param": String, // Parameter to pass to the function
+          "max_gas": Number,
+          "sequential_coins": Number, // Amount
+          "parallel_coins": Number, // Amount
+          "gas_price": Number, // Amount
+        }
       },
       "sender_public_key": String
     },
