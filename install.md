@@ -8,12 +8,12 @@ If you just wish to run a Massa node without compiling it yourself, you
 can simply get the latest binary (download below and go the the next step: [Running a node](run))
 
 -   [Windows
-    executable](https://github.com/massalabs/massa/releases/download/TEST.9.2/massa_TEST.9.2_release_windows.zip)
+    executable](https://github.com/massalabs/massa/releases/download/TEST.10.1/massa_TEST.10.1_release_windows.zip)
 -   [Linux
-    binary](https://github.com/massalabs/massa/releases/download/TEST.9.2/massa_TEST.9.2_release_linux.tar.gz) - only works with libc2.28
+    binary](https://github.com/massalabs/massa/releases/download/TEST.10.1/massa_TEST.10.1_release_linux.tar.gz) - only works with libc2.28
  at least (for example Ubuntu 20.04 and higher)
 -   [MacOS
-    binary](https://github.com/massalabs/massa/releases/download/TEST.9.2/massa_TEST.9.2_release_macos.tar.gz)
+    binary](https://github.com/massalabs/massa/releases/download/TEST.10.1/massa_TEST.10.1_release_macos.tar.gz)
 
 ## From source code
 
