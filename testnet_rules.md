@@ -98,6 +98,8 @@ you have to register with your Discord account. Write something in the
 [Discord](https://discord.com/invite/massa) and our bot will DM you
 instructions.
 
+Important: registration with the chatbot needs to be done at the beginning of every episode
+
 ## From scores to rewards
 
 The launch of mainnet is planned for 2022.
