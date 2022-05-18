@@ -20,6 +20,7 @@ The Massa community is growing and we want to thank everyone who is participatin
 
 ## Setting up a node
 
+- [English - Massa-node container with multiple features](https://hub.docker.com/r/rykcod/massa)
 - [English - Tutorial to create a Massa node](https://medium.com/@altaycrypto/massa-creating-a-node-1065cab11d73)
 - [English - Tutorial and resources to run Massa node & client on Docker](https://github.com/f-lopes/massa-docker)
 - [English - Tutorial to launch a node using a VPS (outdated)](https://mycryptobit99.medium.com/massa-node-setup-guide-e238c45275ac)
