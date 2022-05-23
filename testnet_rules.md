@@ -90,6 +90,11 @@ with the same staking keys will result in roll slashing in the future.
 Running multiple nodes with the same node_privkey.key also reduces
 network health and will be a point of attention for rewards.
 
+Since episode 10 the formula is now : 
+```
+Score = 50 * (produced_blocks/selected_slots) * (active_cycles/nb_cycles_episode) * (1 + routable_samples/routability_trials + total_maxim_factor/routability_trials)
+```
+
 ## Registration
 
 To validate your participation in the testnet staking reward program,
