@@ -1,3 +1,5 @@
+# THIS DOCUMENTATION IS NOT MAINTAINED ANYMORE. USE https://massa.readthedocs.io
+
 # Welcome to the Massa wiki!
 
 For project announcements, we mainly use
