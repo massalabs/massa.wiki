@@ -1,3 +1,5 @@
+# THIS DOCUMENTATION IS NOT MAINTAINED ANYMORE. USE https://massa.readthedocs.io
+
 # Running a node
 
 ## From binaries
