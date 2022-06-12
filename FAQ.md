@@ -315,7 +315,7 @@ Ctrl+A then D
 -   Create screen session named "massa-client":  
 `screen -S massa-client`  
 -   Run the client:  
-`cargo run –release`  
+`cargo run --release`  
 -   Detache from "massa-client" screen session:  
 Ctrl+A then D  
 
