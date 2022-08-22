@@ -1,4 +1,4 @@
-# THIS DOCUMENTATION IS NOT MAINTAINED ANYMORE. USE docs.massa.net
+# THIS DOCUMENTATION IS NOT MAINTAINED ANYMORE. USE https://docs.massa.net
 
 # Welcome to the Massa wiki!
 
