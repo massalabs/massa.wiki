@@ -17,7 +17,7 @@
 - **head incompatibility graph**: graph of incompatible active blocks (see https://arxiv.org/pdf/1803.09029.pdf). The really computed part. -> As is we don't understand the difference with the definition just above
 - **final**: a block becomes final if its fitness is higher than a protocol defined threshold.
 - **stale**: a block is stale when it is incompatible with a final block
-- **fitness**: for a block: 1 + number of endorsement included in the block. for a clique: sum of its blocks fitness. Used to determined if a block is final or not
+- **fitness**: for a block: 1 + number of endorsement included in the block. for a clique: sum of its blocks fitness. Used to determine if a block is final or not
 - **blockclique**: the [clique](https://en.wikipedia.org/wiki/Clique_(graph_theory)) of higher fitness
 
 
