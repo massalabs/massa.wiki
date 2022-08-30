@@ -13,7 +13,7 @@
 
 
 ## Graph stuff
-- **compatibility graph**: graph of all compatible blocks (see https://arxiv.org/pdf/1803.09029.pdf and https://github.com/massalabs/massa/discussions/2161 for more information on compatibility rules). Theorethical construction. Never computed for real.
+- **compatibility graph**: graph of all compatible blocks (see https://arxiv.org/pdf/1803.09029.pdf and https://github.com/massalabs/massa/discussions/2161 for more information on compatibility rules). Theoretical construction. Never computed for real.
 - **head incompatibility graph**: graph of incompatible active blocks (see https://arxiv.org/pdf/1803.09029.pdf). The really computed part. -> As is we don't understand the difference with the definition just above
 - **final**: a block becomes final if its fitness is higher than a protocol defined threshold.
 - **stale**: a block is stale when it is incompatible with a final block
@@ -43,10 +43,4 @@
 ## Miscellaneous
 - **peer VS node**: 1 peer <=> 1 ip address, whereas 1 node <=> 1 public key. A peer can run multiple nodes
 - **node address**: address used to identify a node. Not related to a staking address
-
-
-
-
-
-
 
