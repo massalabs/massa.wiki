@@ -7,7 +7,7 @@
 - **final balance**: balance at the latest final blocks
 - **locked balance**: balance that comes from a roll sell. It is locked for a cycle before being usable again
 - **candidate balance**: balance at latest blocks
-- **ledger vs balance** :the ledger is the long term memory of the blockchain. For every address it may contain a balance, some bytecode, a map of hashes to bytes)
+- **ledger vs balance**:the ledger is the long term memory of the blockchain. For every address it may contain a balance, some bytecode, a map of hashes to bytes)
 - **staking address**: address that has at least one roll 
 
 
